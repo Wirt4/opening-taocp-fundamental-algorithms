@@ -2,6 +2,9 @@
 \usefonttheme{serif}
 \setbeamercolor{structure}{fg=black}
 \graphicspath{{assets/}}
+
+\usepackage{hyperref}
+
 \title{The Art of Computer Programming and Its Relevance Today}
 \author{Wirt ``Erik'' Salthouse}
 \date{2026 July 23}
@@ -86,20 +89,51 @@
   \end{itemize}
 \end{frame}
 
-\begin{frame}{MIX: The Abstraction Maze}
-  ALGO, COBOL, FORTRAN, BASIC, Logo, Pascal, C, Smalltalk, MATLAB, Ada, C++, Objective-C, Perl,
-  Haskell, Java, Python, C\#, Lisp, PHP, Ruby, JavaScript, Go, Rust, Kotlin, Zig ...etc
-  % \begin{itemize}
-  %   \item A fictional machine instead of any real (dateable) one
-  %   \item MIX (1968) $\rightarrow$ MMIX, a RISC machine \cite{knuth2005mmix}
-  %   \item TODO: short MIX or MMIX code sample
-  % \end{itemize}
+\begin{frame}{MIX: The Pencil and Paper Computer}{``Polyunsaturated, 100\% Organic''}
+  %show the diagram
+  \begin{itemize}
+    \item radix-agnostic: the arithmetic and register math can be calculated in base 10
+    \item register size $\approx$ 30 bits
+    \item 4 special-purpose registers
+    \item 6 index registers
+    \item 4000 memory cells ($\approx 2^{12}$)
+    \item Input/Output(I/O) controls for punchcards, typewriters and paper tape
+  \end{itemize}
 \end{frame}
 
-\begin{frame}{You Are Here}
-  \begin{center}
-    \includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{you-are-here.pdf}
-  \end{center}
+\begin{frame}{MMIX: the Upgrade}{\textless something witty\textgreater}
+%show the diagram
+  \begin{itemize}
+\item base 2 number representation
+\item register size = 64 bits
+\item $2^{8}$ general-purpose registers
+\item $2^{9}$ special registers
+\item $2^{64}$ addressable memory cells
+\item Hardware I/O left undefined: uses `TRAP` command for primitive I/O
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Vertical Abstraction}{The Version Most of Us Are Familiar With}
+  %diagram
+  \begin{itemize}
+    \item Usually focuses on the high-level language
+    \item Pseudocode is an informal conceptual abstraction of a high-level language
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Lateral Abstraction}{Where MIX/MMIX fits in}
+  \begin{columns}
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item Even in 1962, high-level languages would go in and out of style
+        \item MIX is a formal conceptual abstraction of a computer
+        \item MIXAL is the Assembly Language for that
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \includegraphics[width=\textwidth]{lateral-abstraction.drawio.pdf}
+    \end{column}
+  \end{columns}
 \end{frame}
 
 \begin{frame}{Stacks, Queues, and Deques}
@@ -260,10 +294,22 @@
           we don't know what's coming next
   \end{itemize}
 \end{frame}
-
+\begin{frame}{Post Script}
+\end{frame}
 \begin{frame}[allowframebreaks]{References}
   \nocite{*}
   \bibliographystyle{apalike}
   \bibliography{taocp_slides_20260723}
+\end{frame}
+\begin{frame}{Post Script}{A Plug...}
+  \begin{center}
+    \includegraphics[width=0.5\textwidth]{plug.jpg}
+  \end{center}
+  I've written an IDE extension of Knuth's simulator.
+  \begin{itemize}
+    \item demo: \href{https://mmix-master-79f76f4cf694.herokuapp.com/}{tinyurl.com/SalthouseMMIX}
+    \item source: \href{https://github.com/Wirt4/mmix-simulator}{github.com/Wirt4/mmix-simulator}
+  \end{itemize}
+  Try it out if you're inclined.
 \end{frame}
 \end{document}
