@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: taocp_slides_20260723.aux
 The style file: apalike.bst
 Database file #1: taocp_slides_20260723.bib
-You've used 15 entries,
+You've used 11 entries,
             1935 wiz_defined-function locations,
-            553 strings with 7008 characters,
-and the built_in function-call counts, 4208 in all, are:
-= -- 441
-> -- 123
-< -- 15
-+ -- 44
-- -- 36
-* -- 275
-:= -- 814
-add.period$ -- 58
-call.type$ -- 15
-change.case$ -- 92
-chr.to.int$ -- 15
-cite$ -- 15
-duplicate$ -- 171
-empty$ -- 271
-format.name$ -- 57
-if$ -- 790
+            531 strings with 5901 characters,
+and the built_in function-call counts, 3092 in all, are:
+= -- 319
+> -- 95
+< -- 11
++ -- 36
+- -- 28
+* -- 201
+:= -- 599
+add.period$ -- 42
+call.type$ -- 11
+change.case$ -- 68
+chr.to.int$ -- 11
+cite$ -- 11
+duplicate$ -- 127
+empty$ -- 198
+format.name$ -- 45
+if$ -- 580
 int.to.chr$ -- 1
 int.to.str$ -- 0
-missing$ -- 8
-newline$ -- 91
-num.names$ -- 45
-pop$ -- 46
+missing$ -- 7
+newline$ -- 67
+num.names$ -- 33
+pop$ -- 38
 preamble$ -- 1
-purify$ -- 93
+purify$ -- 69
 quote$ -- 0
-skip$ -- 147
+skip$ -- 109
 stack$ -- 0
-substring$ -- 207
-swap$ -- 6
+substring$ -- 140
+swap$ -- 5
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 86
+type$ -- 62
 warning$ -- 0
-while$ -- 32
+while$ -- 22
 width$ -- 0
-write$ -- 213
+write$ -- 156

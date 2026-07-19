@@ -1,13 +1,5 @@
 \begin{thebibliography}{}
 
-\bibitem[Danilchenko, 2026]{danilchenko2026knuth}
-Danilchenko, M. (2026).
-\newblock Donald {Knuth}'s ``{Claude}'s cycles'': When {AI} solved a problem
-  the father of {CS} couldn't.
-\newblock
-  \url{https://www.danilchenko.dev/posts/2026-03-25-donald-knuth-claudes-cycles-ai-solves-open-math-problem/}.
-\newblock 25 March 2026. Accessed 15 July 2026.
-
 \bibitem[Knuth, 1997]{knuth1997taocp1}
 Knuth, D.~E. (1997).
 \newblock {\em The Art of Computer Programming, Volume 1: Fundamental
@@ -17,7 +9,7 @@ Knuth, D.~E. (1997).
 \bibitem[Knuth, 2005]{knuth2005mmix}
 Knuth, D.~E. (2005).
 \newblock {\em The Art of Computer Programming, Volume 1, Fascicle 1: {MMIX}, A
-  {RISC} Computer for the New Millennium}.
+  { RISC} Computer for the New Millennium}.
 \newblock Addison-Wesley, Boston, MA.
 
 \bibitem[Knuth, 2023]{knuth2023chatgpt}
@@ -47,20 +39,20 @@ Knuth, D.~E. and Binstock, A. (2008).
 
 \bibitem[Mangan, 2026]{mangan2026gates}
 Mangan, D. (2026).
-\newblock {Bill} {Gates} tells {House} panel `{I} should have never met' with
-  {Jeffrey} {Epstein}.
+\newblock {Bill} {Gates} tells {House} panel `{I} should have never met' with {
+  Jeffrey} {Epstein}.
 \newblock {\em CNBC}.
-\newblock 10 June 2026.
-  \url{https://www.cnbc.com/2026/06/10/bill-gates-jeffrey-epstein-house-oversight-interview.html}.
-  Accessed 17 July 2026.
+\newblock 10 June 2026. \url{
+  https://www.cnbc.com/2026/06/10/bill-gates-jeffrey-epstein-house-oversight-interview.html
+  }. Accessed 17 July 2026.
 
 \bibitem[Morrison and Morrison, 1999]{morrison1999books}
 Morrison, P. and Morrison, P. (1999).
 \newblock 100 or so books that shaped a century of science.
 \newblock {\em American Scientist}, 87(6).
-\newblock November--December 1999. Archived at
-  \url{https://web.archive.org/web/20170617002919/http://www.americanscientist.org/bookshelf/pub/100-or-so-books-that-shaped-a-century-of-science}.
-  Accessed 15 July 2026.
+\newblock November--December 1999. Archived at \url{
+  https://web.archive.org/web/20170617002919/http://www.americanscientist.org/bookshelf/pub/100-or-so-books-that-shaped-a-century-of-science
+  }. Accessed 15 July 2026.
 
 \bibitem[O'Connor and Robertson, 2015]{oconnor2015knuth}
 O'Connor, J.~J. and Robertson, E.~F. (2015).
@@ -69,42 +61,18 @@ O'Connor, J.~J. and Robertson, E.~F. (2015).
 \newblock MacTutor History of Mathematics Archive, University of St Andrews.
   Last updated October 2015. Accessed 18 July 2026.
 
-\bibitem[{Quora}, nd]{quoragates}
-{Quora} (n.d.).
-\newblock Why did {Bill} {Gates} say ``{If} you think you're a really good
-  programmer\ldots read ({Knuth}'s) {Art} of {Computer} {Programming}\ldots
-  {You} should definitely send me a r\'esum\'e if you can read the whole
-  thing''?
-\newblock
-  \url{https://www.quora.com/Why-did-Bill-Gates-say-If-you-think-you-re-a-really-good-programmer-read-Knuth-s-Art-of-Computer-Programming-You-should-definitely-send-me-a-r%C3%A9sum%C3%A9-if-you-can-read-the-whole-thing}.
-\newblock Accessed 18 July 2026.
-
 \bibitem[Roberts, 2018]{roberts2018yoda}
 Roberts, S. (2018).
 \newblock The {Yoda} of {Silicon} {Valley}.
 \newblock {\em The New York Times}.
-\newblock 17 December 2018. Archived at
-  \url{https://web.archive.org/web/20181231194213/https://www.nytimes.com/2018/12/17/science/donald-knuth-computers-algorithms-programming.html}.
-  Accessed 17 July 2026.
-
-\bibitem[Rogers, 2013]{rogers2013review}
-Rogers, J.~D. (2013).
-\newblock Review of {The} {Art} of {Computer} {Programming}, {Volume} {4A} by
-  {Donald} {E.} {Knuth}.
-\newblock {\em ACM SIGACT News}, 44(2):36--39.
-\newblock June 2013. \url{https://dl.acm.org/doi/epdf/10.1145/2491533.2491544}.
-  Accessed 17 July 2026.
+\newblock 17 December 2018. Archived at \url{
+  https://web.archive.org/web/20181231194213/https://www.nytimes.com/2018/12/17/science/donald-knuth-computers-algorithms-programming.html
+  }. Accessed 17 July 2026.
 
 \bibitem[Ruckert, nd]{ruckertswym}
 Ruckert, M. (n.d.).
 \newblock {MMIX} instruction set: {SWYM} --- sympathize with your machinery.
 \newblock \url{https://mmix.cs.hm.edu/doc/instructions/swym.html}.
 \newblock The MMIX Supersite. Accessed 18 July 2026.
-
-\bibitem[{Wikipedia contributors}, 2026]{wikipedia2026potrzebie}
-{Wikipedia contributors} (2026).
-\newblock Potrzebie.
-\newblock \url{https://en.wikipedia.org/wiki/Potrzebie}.
-\newblock Wikipedia, The Free Encyclopedia. Accessed 18 July 2026.
 
 \end{thebibliography}

@@ -1,6 +1,7 @@
 \documentclass{beamer}
 \usefonttheme{serif}
 \setbeamercolor{structure}{fg=black}
+\graphicspath{{assets/}}
 \title{The Art of Computer Programming and Its Relevance Today}
 \author{Wirt ``Erik'' Salthouse}
 \date{2026 July 23}
@@ -8,87 +9,257 @@
 \begin{document}
 \frame{\titlepage}
 
-%Intro
+%=====================================================================
+% Intro (~4 min)
+%=====================================================================
+\section{Introduction}
 
-%Assumptions
-%What is the Art of Computer Programming
-%Who is Donald Knuth
-%Other Knuth Works: TeX, Concrete Mathematics, and Literate Programming
-%Scope of the talk: pretty much talking about Volume 1
+\begin{frame}{Assumptions}
+  \begin{itemize}
+    \item TODO: what I assume the audience already knows
+    \item TODO: what I am \emph{not} assuming (no MIX/MMIX, no heavy math)
+  \end{itemize}
+\end{frame}
 
-%Thesis
+\begin{frame}{What Is \emph{The Art of Computer Programming}?}
+  \begin{columns}
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item Multi-volume survey of algorithms and their analysis \cite{knuth1997taocp1}
+        \item Begun 1962; Volumes 1--3 published 1968--1973
+        \item Named one of the ``100 or so books that shaped a century of science'' \cite{morrison1999books}
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \includegraphics[width=\textwidth]{taocp-full-set.jpg}
+    \end{column}
+  \end{columns}
+\end{frame}
 
-%TAOCP: Underlying Premise and Beliefs
-%Algorithm Analysis(Math Math Math)
-%MIX and MMIX: Lateral Abstraction
-%Stacks Queues and Deques: explained as if new and in-depth
-% --The railway diagrams
-% --An excerpt from the bibliography
-%Linked Allocation and Sequential Allocation
-% --For all list forms, and in-depth
-% --DIY garbage collection (excerpt)
-%Trees and Directed Graphs
-% --The family tree diagrams
+\begin{frame}{Who Is Donald Knuth?}
+  \begin{columns}
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item Professor Emeritus, Stanford \cite{oconnor2015knuth}
+        \item Turing Award, 1974, for Volumes 1--3
+        \item TODO: short biography beats (Milwaukee, Case, Caltech)
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \includegraphics[width=\textwidth]{donald-knuth.jpg}
+    \end{column}
+  \end{columns}
+\end{frame}
 
-% Antithesis
+\begin{frame}{Other Knuth Works}
+  \begin{itemize}
+    \item \TeX{} and METAFONT
+    \item \emph{Concrete Mathematics}
+    \item Literate Programming
+    \item TODO: one line on each; connect back to TAOCP
+  \end{itemize}
+\end{frame}
 
-% It's difficult to read
-% - Some hardcore big sigma math even when describing tree structures
-% - The MIX/MMIX notation is based on machine code, which is substantially different from high-level languages
-% - The MIX/MMIX notation is peculiar unto itself: the only reason to learn it is to read TAOCP in-depth
-% - The Algorithmic notation (like <- for assign) can also be a learning curve
+\begin{frame}{Scope of This Talk}
+  \begin{itemize}
+    \item Pretty much Volume 1: \emph{Fundamental Algorithms} \cite{knuth1997taocp1}
+    \item Plus the MMIX fascicle where relevant \cite{knuth2005mmix}
+  \end{itemize}
+\end{frame}
 
-% Works Slowly
-% - 10 years to write TeX (interrupted TAOCP to write)  
-% - "Notorious Perfectionist" (cite NYT article https://www.nytimes.com/2018/12/17/science/donald-knuth-computers-algorithms-programming.html)
+%=====================================================================
+% Thesis (~9 min)
+%=====================================================================
+\section{Thesis}
 
-% The work is incomplete
-%   - derive his working rate in terms of published work per year
-%   - 88 years old: back half of  volume 4 remains unpublished, 
-%   - volumes 5, 6 and 7 remain unpublished (and any remaining fascicles)
-%   - "Reading the whole thing" was probably a safe bet with Bill Gates
+\begin{frame}{TAOCP: Underlying Premise and Beliefs}
+  \begin{itemize}
+    \item TODO: programming as an \emph{art}; mastery through analysis
+    \item TODO: quote from the Volume 1 preface
+  \end{itemize}
+\end{frame}
 
-% Not current
-% - Knuth admits'...MIX is now quite obsolete' right there in his own book, which is currently printed with MIX
-% - MMIX fascicle completed in 2005, ~30 years after Microcomputers were introduced
-% - High level languages are ignored
+\begin{frame}{Algorithm Analysis}
+  \begin{itemize}
+    \item TODO: example of a running-time analysis from Volume 1
+    \item TODO: show a representative $\Sigma$-heavy derivation
+  \end{itemize}
+\end{frame}
 
-% The Books are famous for persona over content
-%   - New York Times dubbed him "The Yoda of Silicon Valley"
-%   - All the cool funny little things: MAD Magazine article, Plays the pipe organ, little jokes in books like "Procedure For Reading This Set of Books" flowchart and 'SWYM' MMIX OpCode
-%   - Bill Gates inviting people to apply if they can read TAOCP. Name dropping Bill Gates is an appeal to reputation
-%   - In light of public knowledge over Gates' ties with Sex Trafficker Jeffrey Epstein, banking on "famous hero persona" is dangerous
+\begin{frame}{MIX: The Abstraction Maze}
+  ALGO, COBOL, FORTRAN, BASIC, Logo, Pascal, C, Smalltalk, MATLAB, Ada, C++, Objective-C, Perl,
+  Haskell, Java, Python, C\#, Lisp, PHP, Ruby, JavaScript, Go, Rust, Kotlin, Zig ...etc
+  % \begin{itemize}
+  %   \item A fictional machine instead of any real (dateable) one
+  %   \item MIX (1968) $\rightarrow$ MMIX, a RISC machine \cite{knuth2005mmix}
+  %   \item TODO: short MIX or MMIX code sample
+  % \end{itemize}
+\end{frame}
 
-% Synthesis
+\begin{frame}{You Are Here}
+  \begin{center}
+    \includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{you-are-here.pdf}
+  \end{center}
+\end{frame}
 
-% Writing With Rigor
-% - proof of algorithms by induction
-% - history and lineage all cited
-% - updates according to found errata
+\begin{frame}{Stacks, Queues, and Deques}
+  \begin{itemize}
+    \item Explained as if brand new --- and in depth
+    \item TODO: reproduce the railway-switching diagrams
+    \item TODO: excerpt from the section bibliography
+  \end{itemize}
+\end{frame}
 
-% Timeless Principles 
-% - MMIX is a contemporary abstraction of RISC architecture (need definite proof to back this one up)
-% - The underlying math hasn't changed (also need proof)
-% TeX is a nontrivial contribution
-% - Without TeX, Leslie Lamport could not have built LaTeX
+\begin{frame}{Linked Allocation and Sequential Allocation}
+  \begin{itemize}
+    \item Covered for all list forms, in depth
+    \item TODO: excerpt --- DIY garbage collection
+  \end{itemize}
+\end{frame}
 
-% Historical Appreciation: 
-%  - The Legacy MIX portions are a description of old mainframe computers: could you write on this bad boy? (show picture of IBM 650)
-%  - History and Bibliography portions at the end of major sections
-%  - The book is of itself of historical significance in the programming field, (Knuth won the Turing Award in 1974 for vols 1-3) 
+\begin{frame}{Trees and Directed Graphs}
+  \begin{itemize}
+    \item TODO: reproduce the family-tree diagrams
+  \end{itemize}
+\end{frame}
 
-% Explain the full Claude write up
+%=====================================================================
+% Antithesis (~8 min)
+%=====================================================================
+\section{Antithesis}
 
-% The Knuth persona is one that proudly admits when it's incorrect
-%  - persona is very positive compared to Bill Gates: so far, an absence of public controversy or associations with sex traffickers
-%  - rewards people finding errata, $2.56 per fresh bug
-%  - Initially skeptical of LLMs: he publicly posted a 2023 chat session with ChatGPT where he points out the inaccuracies in the answers given
-%  - reviewed Filip Stappers' LLM-driven solution to Hamiltonian cycles with "hats off to Claude"
+\begin{frame}{It's Difficult to Read}
+  \begin{itemize}
+    \item Hardcore $\Sigma$ math, even when describing tree structures
+    \item MIX/MMIX is machine code --- far from high-level languages
+    \item MIX/MMIX is peculiar unto itself: the only reason to learn it
+          is to read TAOCP in depth
+    \item The algorithmic notation ($\leftarrow$ for assignment, etc.)
+          is its own learning curve
+  \end{itemize}
+\end{frame}
 
-% Summary
-% The books are more theory than practice. But it's pretty solid theory.
-% The emphasis on rigor and thoroughness is a nice counterbalance to "yolomode"
-% We have something very in common with the Programmers of 1968: we don't know what's coming next
+\begin{frame}{Works Slowly}
+  \begin{itemize}
+    \item 10 years to write \TeX{} --- interrupting TAOCP to do it
+    \item A ``notorious perfectionist'' \cite{roberts2018yoda}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{The Work Is Incomplete}
+  \begin{itemize}
+    \item TODO: derive his working rate in published work per year
+    \item At 88: the back half of Volume 4 remains unpublished
+    \item Volumes 5, 6, and 7 unpublished (plus remaining fascicles)
+    \item ``Reading the whole thing'' was probably a safe bet with Bill Gates
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Not Current}
+  \begin{itemize}
+    \item Knuth admits ``\ldots MIX is now quite obsolete'' --- in the book
+          still printed with MIX \cite{knuth1997taocp1}
+    \item MMIX fascicle completed in 2005, $\sim$30 years after
+          microcomputers were introduced \cite{knuth2005mmix}
+    \item High-level languages are ignored
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Famous for Persona over Content}
+  \begin{columns}
+    \begin{column}{0.6\textwidth}
+      \begin{itemize}
+        \item ``The Yoda of Silicon Valley'' \cite{roberts2018yoda}
+        \item The cool funny little things: MAD Magazine article, pipe organ
+              \cite{knuthorgan}, the ``Procedure for Reading This Set of Books''
+              flowchart, the SWYM opcode \cite{ruckertswym}
+        \item Bill Gates inviting r\'esum\'es from anyone who reads TAOCP:
+              an appeal to reputation
+        \item Given public knowledge of Gates's ties to sex trafficker
+              Jeffrey Epstein \cite{mangan2026gates}, banking on a
+              ``famous hero persona'' is dangerous
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.4\textwidth}
+      \includegraphics[width=\textwidth]{yoda.jpg}
+      % TODO: consider mad-33-page-36-potrzebie-system-of-weights-and-measures.png / organ.jpeg
+    \end{column}
+  \end{columns}
+\end{frame}
+
+%=====================================================================
+% Synthesis (~7 min)
+%=====================================================================
+\section{Synthesis}
+
+\begin{frame}{Writing with Rigor}
+  \begin{itemize}
+    \item Proofs of algorithms by induction
+    \item History and lineage fully cited
+    \item Updated continually as errata are found
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Timeless Principles}
+  \begin{itemize}
+    \item MMIX is a contemporary abstraction of RISC architecture
+          \cite{knuth2005mmix} % TODO: need definite proof to back this up
+    \item The underlying math hasn't changed % TODO: also need proof
+    \item \TeX{} is a nontrivial contribution: without \TeX{}, Leslie Lamport
+          could not have built \LaTeX{}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Historical Appreciation}
+  \begin{columns}
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item The legacy MIX portions describe old mainframes ---
+              could \emph{you} write on this bad boy?
+        \item History and bibliography sections close each major section
+        \item The book is itself historically significant:
+              Turing Award, 1974, for Volumes 1--3
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \includegraphics[width=\textwidth]{ibm-650-console.jpg}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{A Persona That Proudly Admits When It's Wrong}
+  \begin{itemize}
+    \item Very positive compared to Bill Gates: so far, an absence of public
+          controversy or associations with sex traffickers
+    \item Rewards errata hunters: \$2.56 per fresh bug
+    \item Initially skeptical of LLMs: publicly posted a 2023 ChatGPT session,
+          pointing out the inaccuracies \cite{knuth2023chatgpt}
+    \item Reviewed Filip Stappers' LLM-driven Hamiltonian-cycle solution with
+          ``hats off to Claude'' \cite{knuth2026claude}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{``Claude's Cycles,'' in Full}
+  \begin{itemize}
+    \item TODO: explain the full Claude write-up \cite{knuth2026claude}
+  \end{itemize}
+\end{frame}
+
+%=====================================================================
+% Summary (~2 min)
+%=====================================================================
+\section{Summary}
+
+\begin{frame}{Summary}
+  \begin{itemize}
+    \item The books are more theory than practice --- but it's pretty
+          solid theory
+    \item The emphasis on rigor and thoroughness is a nice counterbalance
+          to ``yolomode''
+    \item We have something in common with the programmers of 1968:
+          we don't know what's coming next
+  \end{itemize}
+\end{frame}
 
 \begin{frame}[allowframebreaks]{References}
   \nocite{*}

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  18 JUL 2026 12:47
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  19 JUL 2026 14:47
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -703,24 +703,24 @@ File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 (./taocp_slides_20260723.aux)
 \openout1 = `taocp_slides_20260723.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 8.
-LaTeX Font Info:    ... okay on input line 8.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 8.
-LaTeX Font Info:    ... okay on input line 8.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 8.
-LaTeX Font Info:    ... okay on input line 8.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 8.
-LaTeX Font Info:    ... okay on input line 8.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 8.
-LaTeX Font Info:    ... okay on input line 8.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 8.
-LaTeX Font Info:    ... okay on input line 8.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 8.
-LaTeX Font Info:    ... okay on input line 8.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 8.
-LaTeX Font Info:    ... okay on input line 8.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 8.
-LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -778,7 +778,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 8.
+Package hyperref Info: Link coloring OFF on input line 9.
 
 (./taocp_slides_20260723.out) (./taocp_slides_20260723.out)
 \@outlinefile=\write5
@@ -810,55 +810,119 @@ tionary-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
 ) (./taocp_slides_20260723.nav) [1
 
-{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] (./taoc
-p_slides_20260723.bbl
-LaTeX Font Info:    Trying to load font information for U+msa on input line 8.
+{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
+LaTeX Font Info:    Trying to load font information for U+msa on input line 22.
+
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 8.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 22.
+
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-Overfull \hbox (105.88889pt too wide) in paragraph at lines 8--9
-\OT1/cmtt/m/n/10.95 2026-[]03-[]25-[]donald-[]knuth-[]claudes-[]cycles-[]ai-[]s
-olves-[]open-[]math-[]problem/$[]\OT1/cmr/m/n/10.95 . 
+) [2
+
+]
+<assets/taocp-full-set.jpg, id=94, 1640.0472pt x 562.7424pt>
+File: assets/taocp-full-set.jpg Graphic file (type jpg)
+<use assets/taocp-full-set.jpg>
+Package pdftex.def Info: assets/taocp-full-set.jpg  used on input line 37.
+(pdftex.def)             Requested size: 138.2795pt x 47.44177pt.
+ [3
+
+ <./assets/taocp-full-set.jpg>]
+Overfull \hbox (8.5928pt too wide) in paragraph at lines 52--52
+\OT1/cmr/m/n/10.95 [[]]  
  []
 
+<assets/donald-knuth.jpg, id=124, 301.125pt x 301.125pt>
+File: assets/donald-knuth.jpg Graphic file (type jpg)
+<use assets/donald-knuth.jpg>
+Package pdftex.def Info: assets/donald-knuth.jpg  used on input line 52.
+(pdftex.def)             Requested size: 138.2795pt x 138.28484pt.
+[4
 
-Overfull \hbox (19.86559pt too wide) in paragraph at lines 53--56
+ <./assets/donald-knuth.jpg>] [5
+
+] [6
+
+] [7
+
+] [8
+
+] [9
+
+]
+<assets/you-are-here.pdf, id=282, 521.0667pt x 442.53331pt>
+File: assets/you-are-here.pdf Graphic file (type pdf)
+<use assets/you-are-here.pdf>
+Package pdftex.def Info: assets/you-are-here.pdf  used on input line 103.
+(pdftex.def)             Requested size: 269.37402pt x 228.77489pt.
+ [10
+
+ <./assets/you-are-here.pdf>] [11
+
+] [12
+
+] [13
+
+] [14
+
+] [15
+
+] [16
+
+] [17
+
+]
+<assets/yoda.jpg, id=503, 1505.625pt x 1171.37625pt>
+File: assets/yoda.jpg Graphic file (type jpg)
+<use assets/yoda.jpg>
+Package pdftex.def Info: assets/yoda.jpg  used on input line 188.
+(pdftex.def)             Requested size: 122.91406pt x 95.6245pt.
+ [18
+
+ <./assets/yoda.jpg>] [19
+
+] [20
+
+]
+<assets/ibm-650-console.jpg, id=587, 3961.80125pt x 3746.99875pt>
+File: assets/ibm-650-console.jpg Graphic file (type jpg)
+<use assets/ibm-650-console.jpg>
+Package pdftex.def Info: assets/ibm-650-console.jpg  used on input line 228.
+(pdftex.def)             Requested size: 138.2795pt x 130.75813pt.
+
+[21
+
+ <./assets/ibm-650-console.jpg>] [22
+
+{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
+ [23
+
+] [24
+
+] (./taocp_slides_20260723.bbl
+Overfull \hbox (19.86559pt too wide) in paragraph at lines 45--48
 \OT1/cmtt/m/n/10.95 bill-[]gates-[]jeffrey-[]epstein-[]house-[]oversight-[]inte
 rview . 
  []
 
-
-Overfull \hbox (547.74748pt too wide) in paragraph at lines 79--80
-\OT1/cmtt/m/n/10.95 Why-[]did-[]Bill-[]Gates-[]say-[]If-[]you-[]think-[]you-[]r
-e-[]a-[]really-[]good-[]programmer-[]read-[]Knuth-[]s-[]Art-[]of-[]Computer-[]P
-rogramming-[]You-[]should-[]definitely-[]send-[]me-[]a-[]r % 
- []
-
-) [2
+) [25
 
  </usr/local/texlive/2026/texmf-dist/tex/latex/beamer/beamericonarticle.pdf>] [
-3
+26
 
 
-] [4
+] [27
 
 
-] [5
+] [28
 
 
-] [6
-
-
-] [7
-
-
-] [8
+] [29
 
 
 ]
@@ -877,24 +941,29 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `taocp_slides_20260723.out' has not changed.
-(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
+(rerunfilecheck)             Checksum: 708C31C48000466073E72C50691DE629;435.
  ) 
 Here is how much of TeX's memory you used:
- 21527 strings out of 467525
- 415336 string characters out of 5418982
- 809465 words of memory out of 5000000
- 49973 multiletter control sequences out of 15000+600000
- 633767 words of font info for 63 fonts, out of 8000000 for 9000
+ 21715 strings out of 467525
+ 418544 string characters out of 5418982
+ 805290 words of memory out of 5000000
+ 50115 multiletter control sequences out of 15000+600000
+ 634455 words of font info for 65 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,14n,123p,416b,597s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb>
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></
-usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></u
-sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb>
-Output written on taocp_slides_20260723.pdf (8 pages, 92131 bytes).
+usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr
+/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/
+local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/l
+ocal/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb></usr/lo
+cal/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/loc
+al/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr
+/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
+Output written on taocp_slides_20260723.pdf (29 pages, 16956666 bytes).
 PDF statistics:
- 299 PDF objects out of 1000 (max. 8388607)
- 269 compressed objects within 3 object streams
- 32 named destinations out of 1000 (max. 500000)
- 43 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 906 PDF objects out of 1000 (max. 8388607)
+ 832 compressed objects within 9 object streams
+ 75 named destinations out of 1000 (max. 500000)
+ 108 words of extra memory for PDF output out of 10000 (max. 10000000)
 
