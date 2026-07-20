@@ -7,6 +7,7 @@
 \graphicspath{{assets/}}
 
 \usepackage{hyperref}
+\usepackage{mflogo}
 
 \title{Opening \emph{The Art of Computer Programming}}
 \author{Wirt ``Erik'' Salthouse}
@@ -20,10 +21,13 @@
 %=====================================================================
 \section{Introduction}
 
-\begin{frame}{Assumptions}
+\begin{frame}{Basic Assumptions}
+...I'm Guessing Everyone Here
   \begin{itemize}
-    \item TODO: what I assume the audience already knows
-    \item TODO: what I am \emph{not} assuming (no MIX/MMIX, no heavy math)
+	\item Has written some code in a high-level programming language
+	\item Can distinguish between a compiled and interpreted programming language
+	\item Has a rough understanding of Assembly Language
+	\item Appreciates assumptions stated at the start of a presentation.
   \end{itemize}
 \end{frame}
 
@@ -31,9 +35,47 @@
   \begin{columns}
     \begin{column}{0.66\textwidth}
       \begin{itemize}
-        \item Multi-volume survey of algorithms and their analysis \cite{knuth1997taocp1}
-        \item Begun 1962; Volumes 1--3 published 1968--1973
-        \item Named one of the ``100 or so books that shaped a century of science'' \cite{morrison1999books}
+        \item A deep dive on algorithm analysis
+        \item A multi-volume work 
+		\begin{itemize}
+			\item Volumes 1--3 published 1968--1973
+			\item Volume 4 is still in progress as of 2026
+		\end{itemize}
+       	\item Commonly Abbreviated as ``TAOCP''
+	\item Written by Donald E. Knuth
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.37\textwidth}
+	 \includegraphics[width=\textwidth]{taocp-full-set.jpg}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Who the Heck is Donald Knuth {\emph{(kə-NOOTH)}}?}
+	\begin{columns}
+		\begin{column}{.33\textwidth}
+      			\includegraphics[width=\textwidth]{donald-knuth.jpg}
+		\end{column}
+			\begin{itemize}
+				\item PhD in mathematics from the California Institute of Technology
+				\item Writer of \emph{The Art of Computer Programming}
+				\item Winner of the 1974 Turing Award (largely because of TAOCP)
+				\item Creator of \TeX{} and \MF{}
+				\item Currently Professor Emeritus at Stanford University
+			\end{itemize}
+		\begin{column}{.67\textwidth}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{What \emph{Isn't} The Art of Computer Programming?}
+  \begin{columns}
+    \begin{column}{0.66\textwidth}
+      \begin{itemize}
+	\item An introduction to coding
+	\item A manual for a high-level language
+	\item A guide on best practices or styling
+        \item Short
       \end{itemize}
     \end{column}
     \begin{column}{0.37\textwidth}
@@ -42,54 +84,82 @@
   \end{columns}
 \end{frame}
 
-\begin{frame}{Who Is Donald Knuth?}
-  \begin{columns}
-    \begin{column}{0.66\textwidth}
-      \begin{itemize}
-        \item Professor Emeritus, Stanford \cite{oconnor2015knuth}
-        \item Turing Award, 1974, for Volumes 1--3
-        \item TODO: short biography beats (Milwaukee, Case, Caltech)
-      \end{itemize}
-    \end{column}
-    \begin{column}{0.37\textwidth}
-      \includegraphics[width=\textwidth]{donald-knuth.jpg}
-    \end{column}
-  \end{columns}
-\end{frame}
-
-\begin{frame}{Other Knuth Works}
-  \begin{itemize}
-    \item \TeX{} and METAFONT
-    \item \emph{Concrete Mathematics}
-    \item Literate Programming
-    \item TODO: one line on each; connect back to TAOCP
-  \end{itemize}
-\end{frame}
-
 \begin{frame}{Scope of This Talk}
-  \begin{itemize}
-    \item Pretty much Volume 1: \emph{Fundamental Algorithms} \cite{knuth1997taocp1}
-    \item Plus the MMIX fascicle where relevant \cite{knuth2005mmix}
-  \end{itemize}
+	\begin{itemize}
+		\item Vol 1 of TAOCP and relevant Supplements
+		\item Donald Knuth
+			\begin{itemize}
+				\item Discussing this book requires discussing the author
+			\end{itemize}
+		\item Pros and cons
+	\end{itemize}
 \end{frame}
+
 
 %=====================================================================
 % Thesis (~9 min)
 %=====================================================================
 \section{Thesis}
 
-\begin{frame}{TAOCP: Underlying Premise and Beliefs}
-  \begin{itemize}
-    \item TODO: programming as an \emph{art}; mastery through analysis
-    \item TODO: quote from the Volume 1 preface
-  \end{itemize}
+\begin{frame}
+	So Why Read It?
+\end{frame}
+\begin{frame}{In Knuth's Words}
+	\begin{columns}
+		\begin[.33\textarea]{column}
+			 \includegraphics[width=\textwidth]{donald-knuth.jpg}
+		\end{column}
+		\begin[.66\textarea]{column}
+			\begin{itemize}
+				\item ``...[A]fter decades of observation I've come to believe that one particular talent stands out among the world-class programmers I've known --- namely, an ability to move effortlessly between different levels of abstraction''
+\cite[p.~iii]{ruckert2015}
+				\item ``The process of of preparing programs for a digital computer is especially attractive, not only because it can be but also because it can be an aesthetic experience much like composing poetry or music.'' \cite[p.~v]{knuth1997taocp1}
+  			\end{itemize}
+		\end{column}
+\end{frame}
+
+\begin{frame}{In Other Words}
+	\begin{columns}
+		\begin[.66\textarea]{column}
+			\begin{itemize}
+				\item You get better at the HOW by tunneling into the WHY
+				\item It's fun
+			\end{itemize}
+		\end{column}
+		\begin[.37\textarea]{column}
+ 			\includegraphics[width=\textwidth]{neom-V1NTzSrnXvw-unsplash.jpg}
+		\end{column}
+	\end{columns}
 \end{frame}
 
 \begin{frame}
-  The Cool Stuff
+  Vol 1 of \emph{The Art of Computer Programming} 
+The Cool Stuff
 \end{frame}
+\begin{frame}{Context}{Computing in the 1960s}
+  \begin{columns}
+    \begin{column}{.33\textwidth}
+            \includegraphics[width=\textwidth]{2001-moonwatcher.jpg}
+            artist's representation
+      \end{column}
+    \begin{column}{.67\textwidth}
+      Workflow
+      \begin{itemize}
+        \item No such thing as a "personal" computer
+        \item Source code documents were stacks of paper punched cards
+        \item Ordered stacks of punched cards would be checked in at the computer center
+        \item Turnaround time could be in terms of \emph{hours}
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \cite{eisenson1967Kropotchev}
 
-\begin{frame}{A Math-First Approach}
+  ``Machine time was expensive, more expensive than the time of the mathematicians and scientists who needed to use the machines...''
+  \cite{britannicaunivac}
+
+  So how do you solve problems using a machine you can't touch?
+\end{frame}
+\begin{frame}{Solution 1: A Math-First Approach}
   The "Preliminaries" include sections and problem sets for:
   \begin{itemize}
     \item Proof by Induction and Number Theory
@@ -155,7 +225,7 @@
   \end{columns}
 \end{frame}
  
-\begin{frame}{MIX: The Pencil and Paper Computer}{``Polyunsaturated, 100\% Organic''}
+\begin{frame}{Solution 2: A Pencil and Paper Model}{MIX}
   %show the diagram
   \begin{itemize}
     \item radix-agnostic: the arithmetic and register math can be calculated in base 10
@@ -165,9 +235,10 @@
     \item 4000 memory cells ($\approx 2^{12}$)
     \item Input/Output(I/O) controls for punchcards, typewriters and paper tape
   \end{itemize}
+  But how is it useful today?
 \end{frame}
 
-\begin{frame}{MMIX: the Upgrade}{\textless something witty\textgreater}
+\begin{frame}{MMIX: the Upgrade}{For when you don't typewrite punch cards}
 %show the diagram
   \begin{itemize}
 \item base 2 number representation
@@ -241,7 +312,7 @@
     \item Hardcore $\Sigma$ math, even when describing tree structures
     \item MIX/MMIX is machine code --- far from high-level languages
     \item MIX/MMIX is peculiar unto itself: the only reason to learn it
-          is to read TAOCP in depth
+          is to read \emph{The Art of Computer Programming} in depth
     \item The algorithmic notation ($\leftarrow$ for assignment, etc.)
           is its own learning curve
   \end{itemize}
@@ -249,7 +320,7 @@
 
 \begin{frame}{Knuth Works Slowly}
   \begin{itemize}
-    \item 10 years to write \TeX{} --- interrupting TAOCP to do it
+    \item 10 years to write \TeX{} --- interrupting work on \emph{The Art of Computer Programming} to do it
     \item A ``notorious perfectionist'' \cite{roberts2018yoda}
   \end{itemize}
 \end{frame}
