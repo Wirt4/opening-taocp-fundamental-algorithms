@@ -8,7 +8,7 @@
 
 \usepackage{hyperref}
 
-\title{The Art of Computer Programming and Its Relevance Today}
+\title{Opening \emph{The Art of Computer Programming}}
 \author{Wirt ``Erik'' Salthouse}
 \date{2026 July 23}
 
@@ -29,14 +29,14 @@
 
 \begin{frame}{What Is \emph{The Art of Computer Programming}?}
   \begin{columns}
-    \begin{column}{0.55\textwidth}
+    \begin{column}{0.66\textwidth}
       \begin{itemize}
         \item Multi-volume survey of algorithms and their analysis \cite{knuth1997taocp1}
         \item Begun 1962; Volumes 1--3 published 1968--1973
         \item Named one of the ``100 or so books that shaped a century of science'' \cite{morrison1999books}
       \end{itemize}
     \end{column}
-    \begin{column}{0.45\textwidth}
+    \begin{column}{0.37\textwidth}
       \includegraphics[width=\textwidth]{taocp-full-set.jpg}
     \end{column}
   \end{columns}
@@ -44,14 +44,14 @@
 
 \begin{frame}{Who Is Donald Knuth?}
   \begin{columns}
-    \begin{column}{0.55\textwidth}
+    \begin{column}{0.66\textwidth}
       \begin{itemize}
         \item Professor Emeritus, Stanford \cite{oconnor2015knuth}
         \item Turing Award, 1974, for Volumes 1--3
         \item TODO: short biography beats (Milwaukee, Case, Caltech)
       \end{itemize}
     \end{column}
-    \begin{column}{0.45\textwidth}
+    \begin{column}{0.37\textwidth}
       \includegraphics[width=\textwidth]{donald-knuth.jpg}
     \end{column}
   \end{columns}
@@ -86,10 +86,10 @@
 \end{frame}
 
 \begin{frame}
-  \title{The Cool Stuff}
+  The Cool Stuff
 \end{frame}
 
-\begin{frame}{Mathematical Preliminaries}{{It's only ``basic'' if you have a PhD}}
+\begin{frame}{A Math-First Approach}
   The "Preliminaries" include sections and problem sets for:
   \begin{itemize}
     \item Proof by Induction and Number Theory
@@ -123,10 +123,38 @@
   \end{itemize}
 \end{frame}
 
-\begin{frame}{Algorithm Analysis and \emph{O}-notation}
-  some really cool stuff... more math, yayyy
+\begin{frame}{Algorithm Analysis and \(O\) - Notation}{That Thing Always Asked About In Coding Interviews}
+  \begin{columns}
+    \begin{column}{0.33\textwidth}
+      \includegraphics[width=\textwidth]{big-o-complexity-chart.png}
+    \end{column}
+    \begin{column}{0.67\textwidth}
+      \begin{itemize}
+    \item Based on Paul Bachmann's 1894 notation for approximation
+    \item \(O\) for upper bound
+    \item \(\Omega\) for lower bound 
+    \item \(\Theta\) for when \( O\) and \(\Omega\) are basically the same
+  \end{itemize}
+    \end{column}
+  \end{columns}
 \end{frame}
 
+\begin{frame}{Knuth on Big \(O\)}{Excerpts from a Letter to Notices of the American Mathematical Society}
+  \begin{columns}
+    \begin{column}{.33\textwidth}
+      \includegraphics[width=\textwidth]{donald-knuth.jpg}
+    \end{column}
+    \begin{column}{.67\textwidth}
+  ``...(\(O\) notation) significantly simplifies calculations because it allows us to be sloppy — but in a satisfactorily controlled way.''
+
+
+  ``Indeed, I have not needed to use “o” in 2200 pages of The Art of Computer Programming, although many techniques of advanced calculus are applied throughout those books to a great variety of problems.''
+
+      \cite{borovik2008calculus}
+    \end{column}
+  \end{columns}
+\end{frame}
+ 
 \begin{frame}{MIX: The Pencil and Paper Computer}{``Polyunsaturated, 100\% Organic''}
   %show the diagram
   \begin{itemize}
@@ -152,12 +180,18 @@
 \end{frame}
 
 \begin{frame}{Vertical Abstraction}{The Version Most of Us Are Familiar With}
-  %diagram
-  \begin{itemize}
-    \item Usually focuses on the high-level language
+  \begin{columns}
+  \begin{column}{.33\textwidth}
+    \includegraphics[width=\textwidth]{vertical-abstraction.drawio.pdf}
+    \end{column}
+    \begin{column}{.67\textwidth}
+      \begin{itemize}
+        \item Usually focuses on the high-level language
     \item Pseudocode is an informal conceptual abstraction of a high-level language
   \end{itemize}
-\end{frame}
+    \end{column}
+  \end{columns}
+  \end{frame}
 
 \begin{frame}{Lateral Abstraction}{Where MIX/MMIX fits in}
   \begin{columns}
