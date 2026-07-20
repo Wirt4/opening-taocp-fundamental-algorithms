@@ -1,6 +1,9 @@
 \documentclass{beamer}
 \usefonttheme{serif}
 \setbeamercolor{structure}{fg=black}
+\setbeamertemplate{itemize item}[circle]
+\setbeamertemplate{itemize subitem}{}
+\setbeamertemplate{itemize subsubitem}{}
 \graphicspath{{assets/}}
 
 \usepackage{hyperref}
@@ -86,12 +89,42 @@
   \title{The Cool Stuff}
 \end{frame}
 
-\begin{frame}{Math Math Math}{Preliminaries}
-  \emph{TAOCP} includes sections and problem sets for
+\begin{frame}{Mathematical Preliminaries}{{It's only ``basic'' if you have a PhD}}
+  The "Preliminaries" include sections and problem sets for:
   \begin{itemize}
-    \item TODO: example of a running-time analysis from Volume 1
-    \item TODO: show a representative $\Sigma$-heavy derivation
+    \item Proof by Induction and Number Theory
+    \item Powers and Logarithms
+      \begin{itemize}
+        \item \(x^y\), \(\log{x}{y}\)
+      \end{itemize}
+    \item Sums and Products
+      \begin{itemize}
+        \item \(\Sigma\), \(\Pi\)
+      \end{itemize}
+    \item Binomial Coefficients
+      \begin{itemize}
+        \item \(\binom{n}{k}\)
+    \end{itemize}
+    \item Harmonic Numbers
+      \begin{itemize}
+        \item \( H_n = \sum_{k=1}^{n} \frac{1}{k}\)
+        \textsubscript{
+          \cite[p.~75]{knuth1997taocp1}
+        }
+    \end{itemize}
+    \item Generating Functions
+      \begin{itemize}
+        \item \(G(z) = a_0 + a_1z + a_2z^2 + \cdots = \sum_{n \ge 0} a_nz^n\)
+          \textsubscript{
+            \cite[p.~87]{knuth1997taocp1}
+          }
+      \end{itemize}
+    \item \emph{And} ...
   \end{itemize}
+\end{frame}
+
+\begin{frame}{Algorithm Analysis and \emph{O}-notation}
+  some really cool stuff... more math, yayyy
 \end{frame}
 
 \begin{frame}{MIX: The Pencil and Paper Computer}{``Polyunsaturated, 100\% Organic''}
