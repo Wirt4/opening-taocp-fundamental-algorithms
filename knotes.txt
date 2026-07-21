@@ -1,0 +1,38 @@
+
+  ---
+  Bibliography Errors
+
+  ---
+  Spelling / Typo Errors
+
+  ┌─────────┬──────────────────────┬─────────────────────┐            
+  │  Line   │      As written      │      Should be      │
+  ├─────────┼────────────────────────┼─────────────────────┤
+  │ 143     │ Hexidemical            │ Hexadecimal         │
+  ├─────────┼───────────────────────┼───────────────────────┤
+  │ 295     │ John Von Neuman       │ John Von Neumann      │
+  ├─────────┼───────────────────────┼───────────────────────┤
+  │ 297     │ Edsgar Djikstra       │ Edsger Dijkstra       │
+  ├─────────┼───────────────────────┼───────────────────────┤
+  │ 303     │ List Implemtation     │ List Implementation   │
+  ├─────────┼───────────────────────┼───────────────────────┤
+  │ 331     │ Gustav Kirchov        │ Gustav Kirchhoff      │
+  ├─────────┼───────────────────────┼───────────────────────┤
+  │ 394     │ Assocation            │ Association           │
+  ├─────────┼───────────────────────┼───────────────────────┤
+  │ 396–397 │ Jeffery Epstein (×2)  │ Jeffrey Epstein       │
+  ├─────────┼───────────────────────┼───────────────────────┤
+  │ 413     │ Rarley                │ Rarely                │
+  ├─────────┼───────────────────────┼───────────────────────┤
+  │ 460     │ The LLM claude solved │ The LLM Claude solved │
+  └─────────┴───────────────────────┴───────────────────────┘
+
+  ---
+  Content Gaps (incomplete slides)
+
+  - Line 104–105 — "So Why Read It?" frame is completely empty.
+  - Lines 143–145 — "The Hexadecimal Dollar" frame has only a %TODO: add quote comment, no content.
+  - Lines 286–288 — Unnamed, blank frame (no title, no content) — likely an accidental leftover.
+  - Line 516 — Bullet point under "AI Skeptic" is \item with no text.
+
+This presentation has problems. List them all. 

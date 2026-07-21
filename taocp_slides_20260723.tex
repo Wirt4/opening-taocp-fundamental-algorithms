@@ -39,7 +39,7 @@
         \item A multi-volume work 
 		\begin{itemize}
 			\item Volumes 1--3 published 1968--1973
-			\item Volume 4 is still in progress as of 2026
+			\item Volume 4 is still in progress
 		\end{itemize}
        	\item Commonly Abbreviated as ``TAOCP''
 	\item Written by Donald E. Knuth
@@ -51,11 +51,12 @@
   \end{columns}
 \end{frame}
 
-\begin{frame}{Who the Heck is Donald Knuth {\emph{(kə-NOOTH)}}?}
+\begin{frame}{Who is Donald Knuth {\emph{(ku-NOOTH)}}?}
 	\begin{columns}
 		\begin{column}{.33\textwidth}
       			\includegraphics[width=\textwidth]{donald-knuth.jpg}
 		\end{column}
+		\begin{column}{.67\textwidth}
 			\begin{itemize}
 				\item PhD in mathematics from the California Institute of Technology
 				\item Writer of \emph{The Art of Computer Programming}
@@ -63,7 +64,6 @@
 				\item Creator of \TeX{} and \MF{}
 				\item Currently Professor Emeritus at Stanford University
 			\end{itemize}
-		\begin{column}{.67\textwidth}
 		\end{column}
 	\end{columns}
 \end{frame}
@@ -102,40 +102,54 @@
 \section{Thesis}
 
 \begin{frame}
-	So Why Read It?
+\Large{So Why Read It?}
 \end{frame}
+
 \begin{frame}{In Knuth's Words}
 	\begin{columns}
-		\begin[.33\textarea]{column}
+		\begin{column}{.33\textwidth}
 			 \includegraphics[width=\textwidth]{donald-knuth.jpg}
 		\end{column}
-		\begin[.66\textarea]{column}
+		\begin{column}{.66\textwidth}
 			\begin{itemize}
-				\item ``...[A]fter decades of observation I've come to believe that one particular talent stands out among the world-class programmers I've known --- namely, an ability to move effortlessly between different levels of abstraction''
+				\item 
+					``...[A]fter decades of observation I've come to believe that one particular talent stands out among the world-class programmers I've known --- namely, an ability to move effortlessly between different levels of abstraction''
 \cite[p.~iii]{ruckert2015}
-				\item ``The process of of preparing programs for a digital computer is especially attractive, not only because it can be but also because it can be an aesthetic experience much like composing poetry or music.'' \cite[p.~v]{knuth1997taocp1}
+				\item 
+					``The process of preparing programs for a digital computer is especially attractive, not only because it can be economically and scientifically rewarding but also because it can be an aesthetic experience much like composing poetry or music.'' 
+				\cite[p.~v]{knuth1997taocp1}
   			\end{itemize}
 		\end{column}
+	\end{columns}
 \end{frame}
 
 \begin{frame}{In Other Words}
 	\begin{columns}
-		\begin[.66\textarea]{column}
+		\begin{column}{.66\textwidth}
 			\begin{itemize}
 				\item You get better at the HOW by tunneling into the WHY
 				\item It's fun
 			\end{itemize}
 		\end{column}
-		\begin[.37\textarea]{column}
+		\begin{column}{.37\textwidth}
  			\includegraphics[width=\textwidth]{neom-V1NTzSrnXvw-unsplash.jpg}
 		\end{column}
 	\end{columns}
 \end{frame}
 
 \begin{frame}
-  Vol 1 of \emph{The Art of Computer Programming} 
 The Cool Stuff
 \end{frame}
+
+\begin{frame}{ One Hexademical Dollar}
+
+``However, I suppose some defects still remain, and I want to fix them as soon as possible. Therefore I will cherfully award \$2.56 to the first finder of each techincal, typographical or historical error.'' From the Preface to the Third Edition of Volume 1. \cite{knuth1997}
+\includegraphics{knuth-check.jpg}\cite{ruskey}
+
+Also offered a version of the reward for errors found in \TeX{} source code, doubling the amount each year.\cite{tug}
+\small{As of 2008, Knuth no longer writes personal checks, but offers signed CDs from his ficticious  "The Bank of San Serriffe"}\cite{knuth2008}
+\end{frame}
+
 \begin{frame}{Context}{Computing in the 1960s}
   \begin{columns}
     \begin{column}{.33\textwidth}
@@ -165,7 +179,7 @@ The Cool Stuff
     \item Proof by Induction and Number Theory
     \item Powers and Logarithms
       \begin{itemize}
-        \item \(x^y\), \(\log{x}{y}\)
+        \item \(x^y\), \(\log_{x} y\)
       \end{itemize}
     \item Sums and Products
       \begin{itemize}
@@ -178,16 +192,12 @@ The Cool Stuff
     \item Harmonic Numbers
       \begin{itemize}
         \item \( H_n = \sum_{k=1}^{n} \frac{1}{k}\)
-        \textsubscript{
           \cite[p.~75]{knuth1997taocp1}
-        }
     \end{itemize}
     \item Generating Functions
       \begin{itemize}
         \item \(G(z) = a_0 + a_1z + a_2z^2 + \cdots = \sum_{n \ge 0} a_nz^n\)
-          \textsubscript{
             \cite[p.~87]{knuth1997taocp1}
-          }
       \end{itemize}
     \item \emph{And} ...
   \end{itemize}
@@ -279,25 +289,79 @@ The Cool Stuff
   \end{columns}
 \end{frame}
 
-\begin{frame}{Stacks, Queues, and Deques}
+\begin{frame}
+\end{frame}
+
+\begin{frame}{List Structures}{Queues, Stacks, and Deques}
+  Not just what they are, but also where they came from
   \begin{itemize}
-    \item Explained as if brand new --- and in depth
-    \item TODO: reproduce the railway-switching diagrams
-    \item TODO: excerpt from the section bibliography
+    \item Etymology of terms
+    \item Credit given to inventors including
+	\begin{itemize}
+		\item John Von Neumann
+		\item Alan Turing
+		\item Edsger Djikstra
+		\item And ...cost accountants
+	\end{itemize}	
   \end{itemize}
 \end{frame}
 
-\begin{frame}{Linked Allocation and Sequential Allocation}
-  \begin{itemize}
-    \item Covered for all list forms, in depth
-    \item TODO: excerpt --- DIY garbage collection
-  \end{itemize}
+\begin{frame}{List Implemtation}{Sequential Allocation Linked Allocation}
+	Example: A 2D Array
+	\begin{columns}
+		\begin{column}{.5\textwidth}
+			Sequential Allocation	
+			\[\operatorname{LOC}(A[J, K]) = a_0 + a_1J + a_2K\]
+				or as we'd know it
+			\[address of \verb|arr[i][j]| = address of \verb|arr[0][0]| + row size * \verb|i| + cell size *\verb|j| \]
+		\end{column}
+		\begin{column}{.5\textwidth}
+			Linked Allocation
+\[\begin{pmatrix}
+50 & 0 & 0 & 0\\
+10 & 0 & 20 & 0\\
+0 & 0 & 0 & 0\\
+-30 & 0 & -60 & 5
+\end{pmatrix}\]
+		becomes
+	      \includegraphics[width=\textwidth]{linked-list-matrix.pdf}
+		\end{column}
+	\end{columns}
 \end{frame}
 
-\begin{frame}{Trees and Directed Graphs}
+\begin{frame}{The Roots of Tree Structures}
+\begin{columns}
+\begin{column}{.33\textwidth}
+  Like with lists, the book explores tree structures in-depth 
   \begin{itemize}
-    \item TODO: reproduce the family-tree diagrams
+	\item mathematical origins back to Gustav Kirchoff
+	\item free trees, oriented trees and  binary trees
+	\item and diagrams of family trees for context
   \end{itemize}
+\end{column}
+\begin{column}{.67\textwidth}
+	\includegraphics[width=\textwidth]{family-tree.pdf}
+\end{column}
+
+\end{columns}
+\end{frame}
+
+\begin{frame}{Memory Management}{Savoring Every Byte}
+	\begin{columns}
+	\begin{column}{.66\textwidth}
+	Presented Optimizations Include
+	\begin{itemize}
+		\item two stacks, one block
+		\item assembly-level garbage collection
+		\item algorithms for dynamic memory allocation
+		\item reusing node fields (see exerpt)
+	\end{itemize}
+	\end{column}
+	\begin{column}{.37\textwidth}
+	\includegraphics[width=\textwidth]{list-heads.pdf}
+		In Chapter 2.3.5, Knuth suggests finding uses for the shaded out cells in the header nodes including `a reference count, or to a pointer to the right end of the List, or an alphabetic name, or a ``scratch'' field that aids traversal algorithms, etc.'
+	\end{column}
+	\end{columns}
 \end{frame}
 
 %=====================================================================
@@ -305,65 +369,102 @@ The Cool Stuff
 %=====================================================================
 \section{Antithesis}
 \begin{frame}
-  \title{However...}
+  Some Counterarguments..
 \end{frame}
-\begin{frame}{It's Difficult to Read}
+\begin{frame}{TAOCP is Famous for Celebrity Over Content}{The Bill Gates Endorsement}
+\begin{columns}
+	\begin{column}{.66\textwidth}
+	``If you think you're a really good programmer...read [Knuth's] Art of Computer Programming... You should definitely send me a r\'esum\'e if you can read the whole thing''
+- Bill Gates
+	\end{column}
+	\begin{column}{.37\textwidth}
+		\includegraphics[width=\textwidth]{bill-gates.jpg}
+	\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Knuth as Celebrity}{"Curious Character" Has Already Been Taken}
+"Oh did you know Donald Knuth..."
+	\begin{itemize}
+		\item Wrote an article for MAD Magazine when he was 19?
+		\item Has a pipe organ in his house?
+		\item Doesn't use email?		
+		\item Was referred to as ``The Yoda of Silicon Valley'' by the New York Times? 
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{The Problem With Celebrity}{Back to Bill Gates}
+	Fame is Fragile
+	\begin{columns}
+		\begin{column}{.5\textwidth}
+			Bill Gates' Association With Jeffry Epstein
+			\begin{itemize}
+				\item In June 2026, Gates testified before the US House Oversight Committee about how he knew the convicted sex trafficker
+				\item Gates denied wrongdoing or knowledge of Epstein's crimes
+				\item True or False, it doesn't matter; Gate's rep as a "good guy" celebrity is marred	
+			\end{itemize}
+		\end{column}
+		\begin{column}{.5\textwidth}
+		\includegraphics[width=\textwidth]{bill-gates.jpg}
+		\includegraphics[width=\textwidth]{epstein.jpg}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{The Problem With Celebrity}{Fame is Irrelevant}
+"Oh did you know Donald Knuth..."
+	\begin{itemize}
+		\item Is a devout Lutheran?
+		\item Wrote ``3:16 Bible Texts Illuminated''?
+		\item Discusses his religious beliefs in the book ``Things a Computer Scientist Rarely Talks About''?
+	\end{itemize}
+If this aspect of his public persona has nothing to do with the work in TAOCP, then neither do the 'funny little man' quirks. 
+\end{frame}
+
+\begin{frame}{TAOCP is Darn Hard to Read}
   \begin{itemize}
-    \item Hardcore $\Sigma$ math, even when describing tree structures
-    \item MIX/MMIX is machine code --- far from high-level languages
-    \item MIX/MMIX is peculiar unto itself: the only reason to learn it
-          is to read \emph{The Art of Computer Programming} in depth
-    \item The algorithmic notation ($\leftarrow$ for assignment, etc.)
+    \item Hardcore Math: Knuth mentions Calculus as a prerequisite
+    \item MIXAL/MMIXAL
+	\begin{itemize}
+		\item is Assembly Code
+		\item the only reason to learn it is to read \emph{The Art of Computer Programming}
+	\end{itemize}
+    \item The algorithmic notation (\(\leftarrow\) for assignment, etc.)
           is its own learning curve
   \end{itemize}
+It's a math textbook wearing a computer suit.
 \end{frame}
 
-\begin{frame}{Knuth Works Slowly}
+\begin{frame}{Knuth Works Slow}
   \begin{itemize}
-    \item 10 years to write \TeX{} --- interrupting work on \emph{The Art of Computer Programming} to do it
-    \item A ``notorious perfectionist'' \cite{roberts2018yoda}
+    \item Volume 1: 1968
+    \item Volume 2: 1969
+    \item Volume 3: 1974
+    \item interrupted work on TAOCP to write \TeX{}
+\item Volume 4A: 2011
+\item Volume 4B: 2022
+    \item A ``notorious perfectionist'' \cite{roberts2018yoda}\cite{acmturingknuth}
   \end{itemize}
 \end{frame}
 
-\begin{frame}{The Work Is Incomplete}
+\begin{frame}{TAOCP Is Incomplete}
   \begin{itemize}
-    \item TODO: derive his working rate in published work per year
-    \item At 88: the back half of Volume 4 remains unpublished
-    \item Volumes 5, 6, and 7 unpublished (plus remaining fascicles)
+    \item The back half of Volume 4 remains unpublished
+    \item The planned Volumes 5, 6, and 7 remain unpublished
+\item Donald Knuth is 88 years old
     \item ``Reading the whole thing'' was probably a safe bet with Bill Gates
   \end{itemize}
 \end{frame}
 
-\begin{frame}{Not Current}
+\begin{frame}{TAOCP Is Outdated}
   \begin{itemize}
     \item Knuth admits ``\ldots MIX is now quite obsolete'' --- in the book
           still printed with MIX \cite{knuth1997taocp1}
     \item MMIX fascicle completed in 2005, $\sim$30 years after
           microcomputers were introduced \cite{knuth2005mmix}
-    \item High-level languages are ignored
+    \item High-level languages remain ignored through subsequent editions
+    \item The LLM Claude solved one of his problems in 2026.
   \end{itemize}
-\end{frame}
-
-\begin{frame}{TAOCP is Famous for Persona over Content}
-  \begin{columns}
-    \begin{column}{0.6\textwidth}
-      \begin{itemize}
-        \item ``The Yoda of Silicon Valley'' \cite{roberts2018yoda}
-        \item The cool funny little things: MAD Magazine article, pipe organ
-              \cite{knuthorgan}, the ``Procedure for Reading This Set of Books''
-              flowchart, the SWYM opcode \cite{ruckertswym}
-        \item Bill Gates inviting r\'esum\'es from anyone who reads TAOCP:
-              an appeal to reputation
-        \item Given public knowledge of Gates's ties to sex trafficker
-              Jeffrey Epstein \cite{mangan2026gates}, banking on a
-              ``famous hero persona'' is dangerous
-      \end{itemize}
-    \end{column}
-    \begin{column}{0.4\textwidth}
-      \includegraphics[width=\textwidth]{yoda.jpg}
-      % TODO: consider mad-33-page-36-potrzebie-system-of-weights-and-measures.png / organ.jpeg
-    \end{column}
-  \end{columns}
 \end{frame}
 
 %=====================================================================
@@ -371,33 +472,39 @@ The Cool Stuff
 %=====================================================================
 \section{Synthesis}
 
-\begin{frame}{Writing with Rigor}
+\begin{frame}
+Some Rejoinders...
+\end{frame}
+
+\begin{frame}{Hard To Read -> Written With Rigor}
   \begin{itemize}
     \item Proofs of algorithms by induction
     \item History and lineage fully cited
-    \item Updated continually as errata are found
+    \item Updated as errata are found: Volume 1 today is NOT Volume 1 from 1968
   \end{itemize}
 \end{frame}
 
-\begin{frame}{Timeless Principles}
+\begin{frame}{Knuth Works Slow -> Designed to Endure}
+From the introduction:``...my new goal has been to concentrate on ``classic''techniques that are likely to remain important for many more decades.., '' \cite{knuth1997}
+
+Some others agree
   \begin{itemize}
-    \item MMIX is a contemporary abstraction of RISC architecture
-          \cite{knuth2005mmix} % TODO: need definite proof to back this up
-    \item The underlying math hasn't changed % TODO: also need proof
-    \item \TeX{} is a nontrivial contribution: without \TeX{}, Leslie Lamport
-          could not have built \LaTeX{}
-  \end{itemize}
+\item ``At a deep level very little has changed in thirty years...
+...While the material in these books is at a fundamental theoretical level no self-respecting programmer should be unaware of it.''\cite{glassbrowi} from an ACCU review of the Third Edition of Volume 1. 
+\item ``You could fashion a super-course from Volume
+1 that replaced the standard courses in discrete mathemat-
+ics, assembly language programming (including subroutines, coroutines, and memory management) and the introductory
+course on data structures...'' - Frank Ruskey on teaching TAOCP in 2011 \cite{ruskey}
+\end{itemize}
 \end{frame}
 
-\begin{frame}{Historical Appreciation}
+\begin{frame}{Outdated -> Historical Appreciation}
   \begin{columns}
     \begin{column}{0.55\textwidth}
       \begin{itemize}
         \item The legacy MIX portions describe old mainframes ---
               could \emph{you} write on this bad boy?
         \item History and bibliography sections close each major section
-        \item The book is itself historically significant:
-              Turing Award, 1974, for Volumes 1--3
       \end{itemize}
     \end{column}
     \begin{column}{0.45\textwidth}
@@ -406,22 +513,23 @@ The Cool Stuff
   \end{columns}
 \end{frame}
 
-\begin{frame}{A Persona That Proudly Admits When It's Wrong}
-  \begin{itemize}
-    \item Very positive compared to Bill Gates: so far, an absence of public
-          controversy or associations with sex traffickers
-    \item Rewards errata hunters: \$2.56 per fresh bug
-    \item Initially skeptical of LLMs: publicly posted a 2023 ChatGPT session,
-          pointing out the inaccuracies \cite{knuth2023chatgpt}
-    \item Reviewed Filip Stappers' LLM-driven Hamiltonian-cycle solution with
-          ``hats off to Claude'' \cite{knuth2026claude}
-  \end{itemize}
-\end{frame}
-
-\begin{frame}{``Claude's Cycles,'' in Full}
-  \begin{itemize}
-    \item TODO: explain the full Claude write-up \cite{knuth2026claude}
-  \end{itemize}
+\begin{frame}{Public Persona -> A Big Part of Which Openly Revises Opinion and Solicits Input }
+	\begin{columns}
+	\begin{column}{.5\textwidth}
+			AI Skeptic
+			\begin{itemize}
+				\item Publicly posted a ChatGPT session in 2023
+				\item 
+			\end{itemize}
+		\end{column}
+		\begin{column}{.5\textwidth}
+		``Hats off to Claude''
+			\begin{itemize}
+				\item Publicly posted a write-up about a solution to one of TAOCP's (upcoming volume) math problems
+			\end{itemize}
+		\end{column}
+	\end{columns}
+	...and still rewards error hunters with the \$2.56 bug bounty
 \end{frame}
 
 %=====================================================================
@@ -438,8 +546,6 @@ The Cool Stuff
     \item We have something in common with the programmers of 1968:
           we don't know what's coming next
   \end{itemize}
-\end{frame}
-\begin{frame}{Post Script}
 \end{frame}
 \begin{frame}[allowframebreaks]{References}
   \nocite{*}
