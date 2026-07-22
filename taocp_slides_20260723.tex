@@ -1,9 +1,9 @@
 \documentclass{beamer}
-\usefonttheme{serif}
-\setbeamercolor{structure}{fg=black}
-\setbeamertemplate{itemize item}[circle]
-\setbeamertemplate{itemize subitem}{}
-\setbeamertemplate{itemize subsubitem}{}
+% \usefonttheme{serif}
+% \setbeamercolor{structure}{fg=black}
+% \setbeamertemplate{itemize item}[circle]
+% \setbeamertemplate{itemize subitem}{}
+% \setbeamertemplate{itemize subsubitem}{}
 \graphicspath{{assets/}}
 
 \usepackage{hyperref}
@@ -143,11 +143,11 @@ The Cool Stuff
 
 \begin{frame}{ One Hexademical Dollar}
 
-``However, I suppose some defects still remain, and I want to fix them as soon as possible. Therefore I will cherfully award \$2.56 to the first finder of each techincal, typographical or historical error.'' From the Preface to the Third Edition of Volume 1. \cite{knuth1997}
-\includegraphics{knuth-check.jpg}\cite{ruskey}
+``However, I suppose some defects still remain, and I want to fix them as soon as possible. Therefore I will cherfully award \$2.56 to the first finder of each techincal, typographical or historical error.'' From the Preface to the Third Edition of Volume 1. \cite{knuth1997taocp1}
+\includegraphics[width=\textwidth]{knuth-check.png}\footnote{\tiny\cite{ruskey2011teaching}}
 
-Also offered a version of the reward for errors found in \TeX{} source code, doubling the amount each year.\cite{tug}
-\small{As of 2008, Knuth no longer writes personal checks, but offers signed CDs from his ficticious  "The Bank of San Serriffe"}\cite{knuth2008}
+Also offered a version of the reward for errors found in \TeX{} source code, doubling the amount each year.\cite{tugwhatis}
+\small{As of 2008, Knuth no longer writes personal checks, but offers signed CDs from his ficticious  "The Bank of San Serriffe"}\cite{knuth2008news}
 \end{frame}
 
 \begin{frame}{Context}{Computing in the 1960s}
@@ -310,7 +310,12 @@ Also offered a version of the reward for errors found in \TeX{} source code, dou
 			Sequential Allocation	
 			\[\operatorname{LOC}(A[J, K]) = a_0 + a_1J + a_2K\]
 				or as we'd know it
-			\[address of \verb|arr[i][j]| = address of \verb|arr[0][0]| + row size * \verb|i| + cell size *\verb|j| \]
+			\begin{align*}
+				&\text{address of } \texttt{arr[i][j]} \\
+				&\quad= \text{address of } \texttt{arr[0][0]} \\
+				&\quad\quad+ \text{row size} \times \texttt{i} \\
+				&\quad\quad+ \text{cell size} \times \texttt{j}
+			\end{align*}
 		\end{column}
 		\begin{column}{.5\textwidth}
 			Linked Allocation
@@ -401,8 +406,8 @@ Also offered a version of the reward for errors found in \TeX{} source code, dou
 			\end{itemize}
 		\end{column}
 		\begin{column}{.5\textwidth}
-		\includegraphics[width=\textwidth]{bill-gates.jpg}
-		\includegraphics[width=\textwidth]{epstein.jpg}
+		\includegraphics[width=\textwidth,height=0.35\textheight,keepaspectratio]{bill-gates.jpg}\\
+		\includegraphics[width=\textwidth,height=0.35\textheight,keepaspectratio]{epstein.jpg}
 		\end{column}
 	\end{columns}
 \end{frame}
@@ -481,16 +486,16 @@ Some Rejoinders...
 \end{frame}
 
 \begin{frame}{Knuth Works Slow -> Designed to Endure}
-From the introduction:``...my new goal has been to concentrate on ``classic''techniques that are likely to remain important for many more decades.., '' \cite{knuth1997}
+From the introduction:``...my new goal has been to concentrate on ``classic''techniques that are likely to remain important for many more decades.., '' \cite{knuth1997taocp1}
 
 Some others agree
   \begin{itemize}
 \item ``At a deep level very little has changed in thirty years...
-...While the material in these books is at a fundamental theoretical level no self-respecting programmer should be unaware of it.''\cite{glassbrowi} from an ACCU review of the Third Edition of Volume 1. 
+...While the material in these books is at a fundamental theoretical level no self-respecting programmer should be unaware of it.''\cite{glassborow1998taocp} from an ACCU review of the Third Edition of Volume 1. 
 \item ``You could fashion a super-course from Volume
 1 that replaced the standard courses in discrete mathemat-
 ics, assembly language programming (including subroutines, coroutines, and memory management) and the introductory
-course on data structures...'' - Frank Ruskey on teaching TAOCP in 2011 \cite{ruskey}
+course on data structures...'' - Frank Ruskey on teaching TAOCP in 2011 \cite{ruskey2011teaching}
 \end{itemize}
 \end{frame}
 
@@ -518,37 +523,38 @@ course on data structures...'' - Frank Ruskey on teaching TAOCP in 2011 \cite{ru
 	% The clickbait version
 	% The ChatGPT experiment -- he was stress testing the model
 	% The claude cycles: he verified the proof
-\end
+\end{frame}
 
 \begin{frame}{Celebrity Revisited}{What All Those \$2.56 Checks Can Buy}
 	Traits of the mythical "Yoda of Silicon Valley"
 	\begin{itemize}
 		\item incentivises feedback
 		\item freely admits when they're wrong
-		\item shows humility or chooses their words very carefully 
+		\item shows humility or chooses their words very carefully
 	\end{itemize}
-\end
-
-%=====================================================================
-% Summary (~2 min)
-%=====================================================================
-\section{Summary}
-
-\begin{frame}{Summary}
-  \begin{itemize}
-    \item The books are more theory than practice --- but it's pretty
-          solid theory
-    \item The emphasis on rigor and thoroughness is a nice counterbalance
-          to ``yolomode''
-    \item We have something in common with the programmers of 1968:
-          we don't know what's coming next
-  \end{itemize}
 \end{frame}
+
+%Hats off to Claude
+
+% panel 1
+% kitten 1 "holds" a pencil and notebook
+% kitten 1: I wonder how people will solve this hard math problem
+% panel 2
+%  kitten 2 stands next to kitten 1 "holding" a calculator his words "large language model" are in a different typeface
+% kitten2: I used a Large Language Model, here's a record of how I did it. 
+% panel 3 (the same image set up of panel 1)
+% kitten 1: Let me double-check the work...
+% panel 4 (same image set-up of panel 2)
+% kitten 1: Wow! That's correct
+% kitten 2: Yay!
+% kitten1: That's pretty cool.
+
 \begin{frame}[allowframebreaks]{References}
   \nocite{*}
   \bibliographystyle{apalike}
   \bibliography{taocp_slides_20260723}
 \end{frame}
+
 \begin{frame}{Post Script}{A Plug...}
   \begin{center}
     \includegraphics[width=0.5\textwidth]{plug.jpg}
