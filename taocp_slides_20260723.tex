@@ -8,6 +8,8 @@
 
 \usepackage{hyperref}
 \usepackage{mflogo}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
 
 \title{Opening \emph{The Art of Computer Programming}}
 \author{Wirt ``Erik'' Salthouse}
@@ -141,13 +143,13 @@
 The Cool Stuff
 \end{frame}
 
-\begin{frame}{ One Hexademical Dollar}
+\begin{frame}{One Hexadecimal Dollar}
 
-``However, I suppose some defects still remain, and I want to fix them as soon as possible. Therefore I will cherfully award \$2.56 to the first finder of each techincal, typographical or historical error.'' From the Preface to the Third Edition of Volume 1. \cite{knuth1997taocp1}
+``However, I suppose some defects still remain, and I want to fix them as soon as possible. Therefore I will cheerfully award \$2.56 to the first finder of each technical, typographical or historical error.'' From the Preface to the Third Edition of Volume 1. \cite{knuth1997taocp1}
 \includegraphics[width=\textwidth]{knuth-check.png}\footnote{\tiny\cite{ruskey2011teaching}}
 
 Also offered a version of the reward for errors found in \TeX{} source code, doubling the amount each year.\cite{tugwhatis}
-\small{As of 2008, Knuth no longer writes personal checks, but offers signed CDs from his ficticious  "The Bank of San Serriffe"}\cite{knuth2008news}
+\small{As of 2008, Knuth no longer writes personal checks, but offers signed CDs from his fictitious  "The Bank of San Serriffe"}\cite{knuth2008news}
 \end{frame}
 
 \begin{frame}{Context}{Computing in the 1960s}
@@ -297,13 +299,13 @@ Also offered a version of the reward for errors found in \TeX{} source code, dou
 	\begin{itemize}
 		\item John Von Neumann
 		\item Alan Turing
-		\item Edsger Djikstra
+		\item Edsger Dijkstra
 		\item And ...cost accountants
 	\end{itemize}	
   \end{itemize}
 \end{frame}
 
-\begin{frame}{List Implemtation}{Sequential Allocation Linked Allocation}
+\begin{frame}{List Implementation}{Sequential Allocation Linked Allocation}
 	Example: A 2D Array
 	\begin{columns}
 		\begin{column}{.5\textwidth}
@@ -336,7 +338,7 @@ Also offered a version of the reward for errors found in \TeX{} source code, dou
 \begin{column}{.33\textwidth}
   Like with lists, the book explores tree structures in-depth 
   \begin{itemize}
-	\item mathematical origins back to Gustav Kirchoff
+	\item mathematical origins back to Gustav Kirchhoff
 	\item free trees, oriented trees and  binary trees
 	\item and diagrams of family trees for context
   \end{itemize}
@@ -356,7 +358,7 @@ Also offered a version of the reward for errors found in \TeX{} source code, dou
 		\item two stacks, one block
 		\item assembly-level garbage collection
 		\item algorithms for dynamic memory allocation
-		\item reusing node fields (see exerpt)
+		\item reusing node fields (see excerpt)
 	\end{itemize}
 	\end{column}
 	\begin{column}{.37\textwidth}
@@ -486,7 +488,7 @@ Some Rejoinders...
 \end{frame}
 
 \begin{frame}{Knuth Works Slow -> Designed to Endure}
-From the introduction:``...my new goal has been to concentrate on ``classic''techniques that are likely to remain important for many more decades.., '' \cite{knuth1997taocp1}
+From the introduction:``...my new goal has been to concentrate on ``classic'' techniques that are likely to remain important for many more decades\ldots, '' \cite{knuth1997taocp1}
 
 Some others agree
   \begin{itemize}
@@ -514,40 +516,69 @@ course on data structures...'' - Frank Ruskey on teaching TAOCP in 2011 \cite{ru
   \end{columns}
 \end{frame}
 
-\begin{frame}{Celebrity Revisited}{Normalized Toxicity}
-	% Let's compare a funny little "Yoda of Silicon Valley" to other computer stars
-	% Djikstra's Ego, Torvalds' being an asshat, the agro clickbait of youtubers
+\begin{frame}{Knuth and AI}{The Clickbait}
+ Donald Knuth became a minor meme in early 2026
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \includegraphics[width=\textwidth]{boing-boing.png}\\[0.6em]
+      \includegraphics[width=\textwidth]{linkedin.png}\\[0.6em]
+      \includegraphics[width=\textwidth]{delphi-praxis.png}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      \includegraphics[width=\textwidth]{youtube-shocked.png}\\[0.6em]
+      \includegraphics[width=\textwidth]{variety.png}
+    \end{column}
+  \end{columns}
+\begin{flushright}
+This merits context.
+\end{flushright}
 \end{frame}
 
-\begin{frame}{Celebrity Revisted}{The ``Hats Off To Claude'' Story}
-	% The clickbait version
-	% The ChatGPT experiment -- he was stress testing the model
-	% The claude cycles: he verified the proof
+\begin{frame}{Knuth and AI}{Hamiltonian Cycles}
+Hamiltonian Cycles Are:
+  \begin{columns}
+    \begin{column}{0.58\textwidth}
+      \begin{itemize}
+        \item Defined as A round trip that visits every vertex on a graph exactly once and returns to the origin\footnote{Not to be confused with an Eulerian Path, which is a cycle that visits each \textit{edge} exactly once}
+        \item Named after Sir William Rowan Hamilton, who sold it as a puzzle game in 1857
+        \item The topic of an upcoming section of TAOCP ``Section 7.2.4: Hamiltonian Paths and Cycles''\cite{knuthfasc8a}
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.42\textwidth}
+      \begin{center}
+     \includegraphics[width=\textwidth]{Hamiltonian_path_3d.pdf}
+      \end{center}
+    \end{column}
+  \end{columns}
 \end{frame}
 
-\begin{frame}{Celebrity Revisited}{What All Those \$2.56 Checks Can Buy}
-	Traits of the mythical "Yoda of Silicon Valley"
-	\begin{itemize}
-		\item incentivises feedback
-		\item freely admits when they're wrong
-		\item shows humility or chooses their words very carefully
-	\end{itemize}
+\begin{frame}{Knuth and AI}{The Story}
+
+Knuth was working with a problem with Hamiltian cycles:
+
+\begin{quotation}
+Consider the digraph with \(m^3\) vertices \(ijk\) for \(0 \le i,j,k < m\), and three arcs from each vertex, namely to \(i^+jk\), \(ij^+k\) and \(ijk^+\), where \(i^+ = (i+1)\bmod m\). Try to find a general decomposition of the arcs into three directed \(m^3\)-cycles, for all \(m > 2\).
+\end{quotation}
+It was solved for \(m=3\). The ``open problem'' part was to generalize ``for all \(m > 2\)''.
+
 \end{frame}
 
-%Hats off to Claude
+\begin{frame}{Knuth, AI and ``Hats Off To Claude''}{Enter Fillip Stappers}
+	His associate, Fillip Stappers ran the question through Claude Opus 4.6 with the following guideline:\footnote{It's unknown whether this was a system prompt or manual boilerplate, the syntax strongly suggests a markdown file}
+	\begin{quotation}
+	** After EVERY exploreXX.py run, IMMEDIATELY update this file [plan.md] before doing anything else. ** No exceptions. Do not start the next exploration until the previous one is documented here.
+	\end{quotation}
 
-% panel 1
-% kitten 1 "holds" a pencil and notebook
-% kitten 1: I wonder how people will solve this hard math problem
-% panel 2
-%  kitten 2 stands next to kitten 1 "holding" a calculator his words "large language model" are in a different typeface
-% kitten2: I used a Large Language Model, here's a record of how I did it. 
-% panel 3 (the same image set up of panel 1)
-% kitten 1: Let me double-check the work...
-% panel 4 (same image set-up of panel 2)
-% kitten 1: Wow! That's correct
-% kitten 2: Yay!
-% kitten1: That's pretty cool.
+	After ~1 hour of multiple explorations, Stappers found a generalization for odd values of \(m\).
+
+	Knuth formally proved it by hand and posted a paper titled ``Claude's Cycles'' praising the innovative use of the model and its capabilities.
+\end{frame}
+
+\begin{frame}{Knuth and AI}{A Dramatization}
+	\begin{center}
+		\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{comic/hats_off_to_claude.pdf}
+	\end{center}
+\end{frame}
 
 \begin{frame}[allowframebreaks]{References}
   \nocite{*}
