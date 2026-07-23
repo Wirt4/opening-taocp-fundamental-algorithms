@@ -1,9 +1,4 @@
 \documentclass{beamer}
-% \usefonttheme{serif}
-% \setbeamercolor{structure}{fg=black}
-% \setbeamertemplate{itemize item}[circle]
-% \setbeamertemplate{itemize subitem}{}
-% \setbeamertemplate{itemize subsubitem}{}
 \graphicspath{{assets/}}
 
 \usepackage{hyperref}
@@ -24,12 +19,11 @@
 \section{Introduction}
 
 \begin{frame}{Basic Assumptions}
-...I'm Guessing Everyone Here
+I'm Guessing Everyone Here \ldots
   \begin{itemize}
 	\item Has written some code in a high-level programming language
-	\item Can distinguish between a compiled and interpreted programming language
-	\item Has a rough understanding of Assembly Language
-	\item Appreciates assumptions stated at the start of a presentation.
+	\item Is interested in low-level programming (or developing an appreciation for)
+	\item Appreciates assumptions stated at the start of a presentation
   \end{itemize}
 \end{frame}
 
@@ -40,34 +34,20 @@
         \item A deep dive on algorithm analysis
         \item A multi-volume work 
 		\begin{itemize}
+			\item Work began in 1962 as a treatise on algorithms
 			\item Volumes 1--3 published 1968--1973
 			\item Volume 4 is still in progress
+			\item The above are part of a proposed 7-volume set
 		\end{itemize}
        	\item Commonly Abbreviated as ``TAOCP''
-	\item Written by Donald E. Knuth
+	\item Written by Donald E. Knuth(Kuh-NOOTH)
+	\item An object of some notoriety (TAOCP was specifically noted in Knuth's 1974 Turing Award)
       \end{itemize}
     \end{column}
     \begin{column}{0.37\textwidth}
-	 \includegraphics[width=\textwidth]{taocp-full-set.jpg}
+	 \includegraphics[width=\textwidth]{The_Art_of_Computer_Programming_(vol._1-4B)-2808.jpg}
     \end{column}
   \end{columns}
-\end{frame}
-
-\begin{frame}{Who is Donald Knuth {\emph{(ku-NOOTH)}}?}
-	\begin{columns}
-		\begin{column}{.33\textwidth}
-      			\includegraphics[width=\textwidth]{donald-knuth.jpg}
-		\end{column}
-		\begin{column}{.67\textwidth}
-			\begin{itemize}
-				\item PhD in mathematics from the California Institute of Technology
-				\item Writer of \emph{The Art of Computer Programming}
-				\item Winner of the 1974 Turing Award (largely because of TAOCP)
-				\item Creator of \TeX{} and \MF{}
-				\item Currently Professor Emeritus at Stanford University
-			\end{itemize}
-		\end{column}
-	\end{columns}
 \end{frame}
 
 \begin{frame}{What \emph{Isn't} The Art of Computer Programming?}
@@ -76,12 +56,12 @@
       \begin{itemize}
 	\item An introduction to coding
 	\item A manual for a high-level language
-	\item A guide on best practices or styling
+	\item A prescriptive guide for best practices or styling
         \item Short
       \end{itemize}
     \end{column}
     \begin{column}{0.37\textwidth}
-      \includegraphics[width=\textwidth]{taocp-full-set.jpg}
+      \includegraphics[width=\textwidth]{The_Art_of_Computer_Programming_(vol._1-4B)-2808.jpg}
     \end{column}
   \end{columns}
 \end{frame}
@@ -89,8 +69,441 @@
 \begin{frame}{Scope of This Talk}
 	\begin{itemize}
 		\item Vol 1 of TAOCP and relevant Supplements
-		\item Pros and cons
+		\item Pros
+		\item Cons
+		\item Takeaways
 	\end{itemize}
+\end{frame}
+ 
+\begin{frame}{Computing in the 1960s}
+  \begin{columns}
+    \begin{column}{.33\textwidth}
+            \includegraphics[width=\textwidth]{IBM-650-computer-business-applications-1954.jpg}
+      \end{column}
+    \begin{column}{.67\textwidth}
+      Workflow
+      \begin{itemize}
+        \item No such thing as a "personal" computer
+        \item Source code documents were stacks of paper punched cards
+        \item Ordered stacks of punched cards would be checked in at the computer center
+        \item Turnaround time to run one program could be hours
+      \end{itemize}
+    \end{column}
+  \end{columns}
+
+What do you do with a system that large and inaccessable? \textit{Simulate it.}
+\end{frame}
+
+\begin{frame}{On Pencil and Paper Computers}{MIX}
+  \begin{columns}
+    \begin{column}{0.45\textwidth}
+      \includegraphics[width=\textwidth,height=0.7\textheight,keepaspectratio]{MIX.jpg}
+    \end{column}
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item Abstraction of a 1960s mainframe
+        \item Radix-agnostic: base 10 or base 2
+        \item Hardwired for punch cards and paper tape
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{On Pencil and Paper Computers}{MMIX}
+  \begin{center}
+    \includegraphics[width=\textwidth,height=0.6\textheight,keepaspectratio]{MMIX.jpg}
+  \end{center}
+  \begin{itemize}
+    \item Modern 64-bit RISC architecture
+    \item $2^{8}$ general-purpose registers
+    \item I/O via \texttt{TRAP} instruction
+  \end{itemize}
+  The systems are less about machine instructions\footnote{Though that hasn't stopped people from writing simulators, cheeck out mine at \url{https://github.com/Wirt4/mmix-simulator}, end of plug} they're formal \emph{notation}
+\end{frame}
+
+\begin{frame}{Math}
+  The "Preliminaries" include sections and problem sets for:
+  \begin{itemize}
+    \item Proof by Induction and Number Theory
+    \item Powers and Logarithms
+      \begin{itemize}
+        \item \(x^y\), \(\log_{x} y\)
+      \end{itemize}
+    \item Sums and Products
+      \begin{itemize}
+        \item \(\Sigma\), \(\Pi\)
+      \end{itemize}
+    \item Binomial Coefficients
+      \begin{itemize}
+        \item \(\binom{n}{k}\)
+    \end{itemize}
+    \item Harmonic Numbers
+      \begin{itemize}
+        \item \( H_n = \sum_{k=1}^{n} \frac{1}{k}\)
+          \cite[p.~75]{knuth1997taocp1}
+    \end{itemize}
+    \item Generating Functions
+      \begin{itemize}
+        \item \(G(z) = a_0 + a_1z + a_2z^2 + \cdots = \sum_{n \ge 0} a_nz^n\)
+            \cite[p.~87]{knuth1997taocp1}
+      \end{itemize}
+    \item \emph{And} ...
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Algorithm Analysis and \(O\) - Notation}{That Thing Always Asked About In Coding Interviews}
+  \begin{columns}
+    \begin{column}{0.33\textwidth}
+      \includegraphics[width=\textwidth]{big-o-complexity-chart.png}
+    \end{column}
+    \begin{column}{0.67\textwidth}
+      \begin{itemize}
+    \item Based on Paul Bachmann's 1894 notation for approximation
+    \item \(O\) for upper bound
+    \item \(\Omega\) for lower bound 
+    \item \(\Theta\) for when \( O\) and \(\Omega\) are basically the same
+  \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Knuth on Big \(O\)}{Excerpts from a Letter to Notices of the American Mathematical Society}
+  \begin{columns}
+    \begin{column}{.33\textwidth}
+      \includegraphics[width=\textwidth]{donald-knuth.jpg}
+    \end{column}
+    \begin{column}{.67\textwidth}
+  ``...(\(O\) notation) significantly simplifies calculations because it allows us to be sloppy — but in a satisfactorily controlled way.''
+
+  ``Indeed, I have not needed to use “o” in 2200 pages of The Art of Computer Programming, although many techniques of advanced calculus are applied throughout those books to a great variety of problems.''
+      \cite{borovik2008calculus}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Vertical Abstraction}{The Version Most of Us Are Familiar With}
+  \begin{itemize}
+    \item Usually focuses on the high-level language
+    \item Pseudocode is an informal conceptual abstraction of a high-level language
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Lateral Abstraction}{Where MIX/MMIX fits in}
+  \begin{columns}
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item Even in 1962, high-level languages would go in and out of style
+        \item MIX is a formal conceptual abstraction of a computer
+        \item MIXAL is the Assembly Language for that
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \includegraphics[width=\textwidth]{lateral-abstraction.drawio.pdf}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{List Structures}{Queues, Stacks, and Deques}
+  Not just what they are, but also where they came from
+  \begin{itemize}
+    \item Etymology of terms
+    \item Credit given to inventors including
+	\begin{itemize}
+		\item John Von Neumann
+		\item Alan Turing
+		\item Edsger Dijkstra
+		\item And \ldots cost accountants
+	\end{itemize}	
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{List Implementation}{Sequential Allocation Linked Allocation}
+	Example: A 2D Array
+	\begin{columns}
+		\begin{column}{.5\textwidth}
+			Sequential Allocation	
+			\[\operatorname{LOC}(A[J, K]) = a_0 + a_1J + a_2K\]
+				or as we'd know it
+			\begin{align*}
+				&\text{address of } \texttt{arr[i][j]} \\
+				&\quad= \text{address of } \texttt{arr[0][0]} \\
+				&\quad\quad+ \text{row size} \times \texttt{i} \\
+				&\quad\quad+ \text{cell size} \times \texttt{j}
+			\end{align*}
+		\end{column}
+		\begin{column}{.5\textwidth}
+			Linked Allocation
+\[\begin{pmatrix}
+50 & 0 & 0 & 0\\
+10 & 0 & 20 & 0\\
+0 & 0 & 0 & 0\\
+-30 & 0 & -60 & 5
+\end{pmatrix}\]
+		becomes
+	      \includegraphics[width=\textwidth]{linked-list-matrix.pdf}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{The Roots of Tree Structures}
+\begin{columns}
+\begin{column}{.33\textwidth}
+  Like with lists, the book explores tree structures in-depth 
+  \begin{itemize}
+	\item mathematical origins back to Gustav Kirchhoff
+	\item free trees, oriented trees and  binary trees
+	\item and diagrams of family trees for context
+  \end{itemize}
+\end{column}
+\begin{column}{.67\textwidth}
+	\includegraphics[width=\textwidth]{family-tree.pdf}
+\end{column}
+
+\end{columns}
+\end{frame}
+
+%\begin{frame}{Memory Management}{Savoring Every Byte}
+%	\begin{columns}
+%	\begin{column}{.66\textwidth}
+%	Presented Optimizations Include
+%	\begin{itemize}
+%		\item two stacks, one block
+%		\item assembly-level garbage collection
+%		\item algorithms for dynamic memory allocation
+%		\item reusing node fields (see excerpt)
+%	\end{itemize}
+%	\end{column}
+%	\begin{column}{.37\textwidth}
+%	\includegraphics[width=\textwidth]{list-heads.pdf}
+%		In Chapter 2.3.5, Knuth suggests finding uses for the shaded out cells in the header nodes including `a reference count, or to a pointer to the right end of the List, or an alphabetic name, or a ``scratch'' field that aids traversal algorithms, etc.'
+%	\end{column}
+%	\end{columns}
+%\end{frame}
+
+\begin{frame}{TAOCP is Darn Hard to Read}
+  \begin{itemize}
+    \item Hardcore Math: Knuth mentions Calculus as a prerequisite
+    \item MIXAL/MMIXAL
+	\begin{itemize}
+		\item is Assembly Code
+		\item the only reason to learn it is to read \emph{The Art of Computer Programming}
+	\end{itemize}
+    \item The algorithmic notation (\(\leftarrow\) for assignment, etc.)
+          is its own learning curve
+  \end{itemize}
+It's a math textbook wearing a computer suit.
+\end{frame}
+
+\begin{frame}{TAOCP Is Incomplete}
+  \begin{itemize}
+    \item The back half of Volume 4 remains unpublished
+    \item The planned Volumes 5, 6, and 7 remain unpublished
+\item Donald Knuth is 88 years old
+    \item ``Reading the whole thing'' was probably a safe bet with Bill Gates
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{TAOCP Is Outdated}
+  \begin{itemize}
+    \item Knuth admits ``\ldots MIX is now quite obsolete'' --- in the book
+          still printed with MIX \cite{knuth1997taocp1}
+    \item MMIX fascicle completed in 2005, $\sim$30 years after
+          microcomputers were introduced \cite{knuth2005mmix}
+    \item High-level languages remain ignored through subsequent editions
+    \item The LLM Claude solved one of his problems in 2026.
+  \end{itemize}
+\end{frame}
+
+%=====================================================================
+% Synthesis (~7 min)
+%=====================================================================
+\section{Synthesis}
+
+\begin{frame}
+Some Rejoinders...
+\end{frame}
+
+\begin{frame}{Written With Rigor}
+  \begin{itemize}
+    \item Proofs of algorithms by induction
+    \item History and lineage fully cited
+    \item Updated as errata are found: Volume 1 today is NOT Volume 1 from 1968
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Designed to Endure}
+From the introduction:``...my new goal has been to concentrate on ``classic'' techniques that are likely to remain important for many more decades\ldots, '' \cite{knuth1997taocp1}
+
+Some others agree
+  \begin{itemize}
+\item ``At a deep level very little has changed in thirty years...
+...While the material in these books is at a fundamental theoretical level no self-respecting programmer should be unaware of it.''\cite{glassborow1998taocp} from an ACCU review of the Third Edition of Volume 1. 
+\item ``You could fashion a super-course from Volume
+1 that replaced the standard courses in discrete mathemat-
+ics, assembly language programming (including subroutines, coroutines, and memory management) and the introductory
+course on data structures...'' - Frank Ruskey on teaching TAOCP in 2011 \cite{ruskey2011teaching}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Historical Context}
+  \begin{columns}
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item The legacy MIX portions describe old mainframes ---
+              could \emph{you} write on this bad boy?
+        \item History and bibliography sections close each major section
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \includegraphics[width=\textwidth]{ibm-650-console.jpg}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Knuth and AI}{The Clickbait}
+ Donald Knuth became a minor meme in early 2026
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \includegraphics[width=\textwidth]{boing-boing.png}\\[0.6em]
+      \includegraphics[width=\textwidth]{linkedin.png}\\[0.6em]
+      \includegraphics[width=\textwidth]{delphi-praxis.png}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      \includegraphics[width=\textwidth]{youtube-shocked.png}\\[0.6em]
+      \includegraphics[width=\textwidth]{variety.png}
+    \end{column}
+  \end{columns}
+\begin{flushright}
+This merits context.
+\end{flushright}
+\end{frame}
+
+\begin{frame}{Knuth and AI}{Hamiltonian Cycles}
+Hamiltonian Cycles Are:
+  \begin{columns}
+    \begin{column}{0.58\textwidth}
+      \begin{itemize}
+        \item Defined as A round trip that visits every vertex on a graph exactly once and returns to the origin\footnote{Not to be confused with an Eulerian Path, which is a cycle that visits each \textit{edge} exactly once}
+        \item Named after Sir William Rowan Hamilton, who sold it as a puzzle game in 1857
+        \item The topic of an upcoming section of TAOCP ``Section 7.2.2.4: Hamiltonian Paths and Cycles''\cite{knuthfasc8a}
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.42\textwidth}
+      \begin{center}
+     \includegraphics[width=\textwidth]{Hamiltonian_path_3d.pdf}
+      \end{center}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Knuth and AI}{The Story}
+
+Knuth was working with a problem with Hamiltian cycles:
+
+\begin{quotation}Consider the digraph with \(m^3\) vertices \(ijk\) for \(0 \le i,j,k < m\), and three arcs from each vertex, namely to \(i^+jk\), \(ij^+k\) and \(ijk^+\), where \(i^+ = (i+1)\bmod m\). Try to find a general decomposition of the arcs into three directed \(m^3\)-cycles, for all \(m > 2\).
+\end{quotation}
+
+It was solved for \(m=3\). The ``open problem'' part was to generalize ``for all \(m > 2\)''.
+
+\end{frame}
+
+\begin{frame}{Knuth, AI and ``Hats Off To Claude''}{Enter Filip Stappers}
+	His friend, Filip Stappers ran the question through Claude Opus 4.6 with the following guideline:\footnote{It's unknown whether this was a system prompt or manual boilerplate, the syntax strongly suggests a markdown file}
+	\begin{quotation}
+	** After EVERY exploreXX.py run, IMMEDIATELY update this file [plan.md] before doing anything else. ** No exceptions. Do not start the next exploration until the previous one is documented here.
+	\end{quotation}
+
+	After ~1 hour of multiple explorations, Stappers found a generalization for odd values of \(m\).
+
+	Knuth formally proved it by hand and posted a paper titled ``Claude's Cycles'' praising the innovative use of the model and its capabilities.
+\end{frame}
+
+\begin{frame}{Knuth and AI}{A Dramatization}
+	\begin{center}
+		\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{comic/hats_off_to_claude.pdf}
+	\end{center}
+\end{frame}
+
+\begin{frame}[allowframebreaks]{References}
+  \nocite{*}
+  \bibliographystyle{apalike}
+  \bibliography{taocp_slides_20260723}
+\end{frame}
+
+\begin{frame}{Post Script}{A Plug...}
+  \begin{center}
+    \includegraphics[width=0.5\textwidth]{plug.jpg}
+  \end{center}
+  I've written an IDE extension of Knuth's simulator.
+  \begin{itemize}
+    \item demo: \href{https://mmix-master-79f76f4cf694.herokuapp.com/}{tinyurl.com/SalthouseMMIX}
+    \item source: \href{https://github.com/Wirt4/mmix-simulator}{github.com/Wirt4/mmix-simulator}
+  \end{itemize}
+  Try it out if you're inclined.
+\end{frame}
+\end{document}
+\begin{frame}{MMIX: the Upgrade}{For when you don't typewrite punch cards}
+%show the diagram
+  \begin{itemize}
+\item base 2 number representation
+\item register size = 64 bits
+\item $2^{8}$ general-purpose registers
+\item $2^{9}$ special registers
+\item $2^{64}$ addressable memory cells
+\item Hardware I/O left undefined: uses `TRAP` command for primitive I/O
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}{The Language Question}{What Coding Language Does It Use?}
+  \begin{itemize}
+    \item TAOCP's algorithms are written in MIXAL: the assembly language for the MIX computer
+    \item MIX is a hypothetical machine Knuth designed specifically for the book in the early 1960s
+    \item Later fascicles introduce MMIXAL, the assembly language for MMIX --- a 64-bit successor, also hypothetical
+    \item The only reason to learn either language is to read \emph{The Art of Computer Programming}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Is MIX a Real Computer?}{Not Quite}
+  \begin{columns}
+    \begin{column}{0.55\textwidth}
+      \begin{itemize}
+        \item MIX is explicitly a ``pencil and paper'' model: radix-agnostic, never built
+        \item Knuth acknowledges ``MIX is now quite obsolete'' --- in the book still printed with MIX \cite{knuth1997taocp1}
+        \item MMIX was designed in 1999 as a modern replacement
+        \item MMIX is also never manufactured; it is defined in a fascicle alongside the text
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \includegraphics[width=\textwidth]{ibm-650-console.jpg}
+      \small{An actual 1950s computer, for comparison}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{There's Also Lots of Math}
+  \begin{itemize}
+    \item Knuth lists Calculus as a prerequisite \cite{knuth1997taocp1}
+    \item The ``Preliminaries'' chapter covers proof by induction, number theory, generating functions, and more
+    \item Big-\(O\) notation for algorithm analysis --- this is where the notation entered CS vocabulary \cite{borovik2008calculus}
+    \item Exercises are rated on a difficulty scale; some are classified as open research problems
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{How Many Books Are There?}
+  \begin{itemize}
+    \item Volumes 1, 2, and 3: published 1968--1973
+    \item Volume 4A: published 2011
+    \item Volume 4B: published 2023 \(\Rightarrow\) that's roughly ``four and a half''
+    \item Volumes 5, 6, and 7 remain planned
+    \item Donald Knuth is 88 years old
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{First Impressions}{A Dramatization}
+  \begin{center}
+    \includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{comic/introduction.pdf}
+  \end{center}
 \end{frame}
 
 
@@ -148,59 +561,6 @@ Also offered a version of the reward for errors found in \TeX{} source code, dou
 \small{As of 2008, Knuth no longer writes personal checks, but offers signed CDs from his fictitious  "The Bank of San Serriffe"}\cite{knuth2008news}
 \end{frame}
 
-\begin{frame}{Context}{Computing in the 1960s}
-  \begin{columns}
-    \begin{column}{.33\textwidth}
-            \includegraphics[width=\textwidth]{2001-moonwatcher.jpg}
-            artist's representation
-      \end{column}
-    \begin{column}{.67\textwidth}
-      Workflow
-      \begin{itemize}
-        \item No such thing as a "personal" computer
-        \item Source code documents were stacks of paper punched cards
-        \item Ordered stacks of punched cards would be checked in at the computer center
-        \item Turnaround time could be in terms of \emph{hours}
-      \end{itemize}
-    \end{column}
-  \end{columns}
-  \cite{eisenson1967Kropotchev}
-
-  ``Machine time was expensive, more expensive than the time of the mathematicians and scientists who needed to use the machines...''
-  \cite{britannicaunivac}
-
-  So how do you solve problems using a machine you can't touch?
-\end{frame}
-\begin{frame}{Solution 1: A Math-First Approach}
-  The "Preliminaries" include sections and problem sets for:
-  \begin{itemize}
-    \item Proof by Induction and Number Theory
-    \item Powers and Logarithms
-      \begin{itemize}
-        \item \(x^y\), \(\log_{x} y\)
-      \end{itemize}
-    \item Sums and Products
-      \begin{itemize}
-        \item \(\Sigma\), \(\Pi\)
-      \end{itemize}
-    \item Binomial Coefficients
-      \begin{itemize}
-        \item \(\binom{n}{k}\)
-    \end{itemize}
-    \item Harmonic Numbers
-      \begin{itemize}
-        \item \( H_n = \sum_{k=1}^{n} \frac{1}{k}\)
-          \cite[p.~75]{knuth1997taocp1}
-    \end{itemize}
-    \item Generating Functions
-      \begin{itemize}
-        \item \(G(z) = a_0 + a_1z + a_2z^2 + \cdots = \sum_{n \ge 0} a_nz^n\)
-            \cite[p.~87]{knuth1997taocp1}
-      \end{itemize}
-    \item \emph{And} ...
-  \end{itemize}
-\end{frame}
-
 \begin{frame}{Algorithm Analysis and \(O\) - Notation}{That Thing Always Asked About In Coding Interviews}
   \begin{columns}
     \begin{column}{0.33\textwidth}
@@ -232,45 +592,13 @@ Also offered a version of the reward for errors found in \TeX{} source code, dou
     \end{column}
   \end{columns}
 \end{frame}
- 
-\begin{frame}{Solution 2: A Pencil and Paper Model}{MIX}
-  %show the diagram
-  \begin{itemize}
-    \item radix-agnostic: the arithmetic and register math can be calculated in base 10
-    \item register size $\approx$ 30 bits
-    \item 4 special-purpose registers
-    \item 6 index registers
-    \item 4000 memory cells ($\approx 2^{12}$)
-    \item Input/Output(I/O) controls for punchcards, typewriters and paper tape
-  \end{itemize}
-  But how is it useful today?
-\end{frame}
-
-\begin{frame}{MMIX: the Upgrade}{For when you don't typewrite punch cards}
-%show the diagram
-  \begin{itemize}
-\item base 2 number representation
-\item register size = 64 bits
-\item $2^{8}$ general-purpose registers
-\item $2^{9}$ special registers
-\item $2^{64}$ addressable memory cells
-\item Hardware I/O left undefined: uses `TRAP` command for primitive I/O
-  \end{itemize}
-\end{frame}
 
 \begin{frame}{Vertical Abstraction}{The Version Most of Us Are Familiar With}
-  \begin{columns}
-  \begin{column}{.33\textwidth}
-    \includegraphics[width=\textwidth]{vertical-abstraction.drawio.pdf}
-    \end{column}
-    \begin{column}{.67\textwidth}
-      \begin{itemize}
-        \item Usually focuses on the high-level language
+  \begin{itemize}
+    \item Usually focuses on the high-level language
     \item Pseudocode is an informal conceptual abstraction of a high-level language
   \end{itemize}
-    \end{column}
-  \end{columns}
-  \end{frame}
+\end{frame}
 
 \begin{frame}{Lateral Abstraction}{Where MIX/MMIX fits in}
   \begin{columns}
