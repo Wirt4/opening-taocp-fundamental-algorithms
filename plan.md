@@ -248,3 +248,53 @@ Deleted lines 474–885 (everything after the first `\end{document}`). File is n
 
 ### Compile — DONE
 Clean compile, 41 pages, zero errors. Status: COMPLETE.
+
+---
+
+# Plan: Fill In Missing Slides
+
+## Status: IN PROGRESS
+
+## Missing Slides Identified (from % comments in .tex)
+
+1. **Line 74** — `% insert introduction slide`: author intro frame before "1960s Computing"
+2. **Lines 191–203** — Big O Notation items stranded outside any frame (stray `\end{frame}`); needs wrapping `\begin{frame}`
+3. **Line 298** — `% add a tired snoopy pic`: insert frame with `assets/tired-kitten.jpg`
+4. **Lines 300–302** — Empty frame needs "change my mind" meme content: "Boundary Tags are good for dynamic memory allocation"
+5. **Lines 304–308** — `The \$2.56 Bug Bounty`: needs `knuth-check.png` + 3 bullets + pull quote
+6. **Lines 310–317** — `Computer Science vs Computer Philosophy`: needs `assets/school-of-athens.png` + bullet points
+7. **Line 319** — `%frame "but what about AI"`: add rhetorical transition frame
+
+## Actions
+
+### 1. Update plan.md — DONE (this entry)
+
+### 2. Add introduction slide (Donald E. Knuth) — DONE
+Two-column frame: donald-knuth.jpg left, 5 biographical bullets right. Bridges "What Is TAOCP?" to "1960s Computing."
+
+### 3. Fix orphaned Big O Notation content — DONE
+Items and closing quote at lines 209–218 were outside any frame (stray `\end{frame}` with no matching begin). Wrapped in a second "Big O Notation" frame. Also fixed two typos (supressing → suppressing, irrelevent → irrelevant, satifactorily → satisfactorily) and cleaned the citation key (`111j` → `111`).
+
+### 4. Add tired-kitten frame and change-my-mind frame — DONE
+Replaced `% add a tired snoopy pic` comment and empty meme frame with:
+- Untitled frame: centered tired-kitten.jpg (0.75\textwidth, height-capped)
+- Untitled frame: bold centered text "Boundary Tags Are Good for Dynamic Memory Allocation / (Change My Mind)"
+
+### 5. Fill in The \$2.56 Bug Bounty frame — DONE
+Two-column layout: knuth-check.png left; 3 bullets + pull quote right.
+Bullets: hexadecimal dollar explanation, what qualifies, personal checks. Quote: "I will cheerfully pay a finder's fee of \$2.56"
+
+### 6. Fill in Computer Science vs Computer Philosophy frame — DONE
+Two-column layout: school-of-athens.png left; 4 items right.
+Items follow the comment notes verbatim: reasoned debate, backing up claims about Russell, insight from debate, hot take about \$2.56 as invitation to the tradition.
+
+### 7. Add "but what about AI?" transition frame — DONE
+Untitled frame with centered \Huge text "…but what about AI?" — rhetorical bridge into the Knuth/AI/Claude's Cycles section.
+
+### 8. Fix pre-existing bug in "What Is TAOCP?" frame — DONE
+Stray `\item` at line 39 was outside the itemize (after `\end{itemize}`) plus an extra `\end{itemize}` at line 40. Moved the item inside the list and removed the extra closing tag. This was causing fatal LaTeX errors on compile.
+
+### 9. Compile PDF to verify — DONE
+Clean compile, 43 pages (up from 41), zero errors. All 7 missing slides added successfully.
+
+## Status: DONE
