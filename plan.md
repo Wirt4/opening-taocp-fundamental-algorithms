@@ -194,3 +194,57 @@ Placeholder citation key `citation needed` is not in the bib file. Removed `\cit
 ### 3. Remove placeholder citation — DONE
 ### 4. Compile PDF to verify — DONE
 Clean compile, 39 pages, no errors.
+
+---
+
+# Plan: Identify Current LaTeX Errors
+
+## Status: IN PROGRESS
+
+## Actions
+
+### 1. Read taocp_slides_20260723.tex — DONE
+Read full file (886 lines). Spotted suspicious commands: `\quote`, `/footnote`, `\ital`, and duplicate `\end{document}`.
+
+### 2. Compile to get live error output — DONE
+`pdflatex -interaction=nonstopmode` produced fatal errors cascading from line 110.
+
+## Errors Found
+
+### Error 1 — `\quote{byte}` at line 104 (undefined command — FATAL)
+`\quote` is not a LaTeX or Beamer command. This corrupts Beamer's internal environment stack, producing a cascade of ~20 errors all reported at line 110 (`\end{frame}`). Fix: `''byte''` (LaTeX double-quotes) or `\textquote{byte}` (requires csquotes).
+
+### Error 2 — `/footnote{...}` at line 104 (missing backslash — FATAL)
+`/footnote{before unit names standarized}` — forward slash instead of backslash. LaTeX sees this as literal text `/footnote{...}` with an unmatched `}`. Fix: `\footnote{before unit names standarized}`.
+
+### Error 3 — `\quote{The Preliminaries}` at line 139 (undefined command — FATAL)
+Same undefined `\quote`. Also causes `! LaTeX Error: Not allowed in LR mode` at line 172 as a downstream consequence. Fix: `''The Preliminaries''` or `\emph{The Preliminaries}`.
+
+### Error 4 — `\ital{00}` at line 182 (undefined command)
+`\ital` is not a standard command. Fix: `\textit{00}`.
+
+### Error 5 — `\ital{50}` at line 186 (undefined command)
+Same as Error 4. Fix: `\textit{50}`.
+
+### Error 6 — Duplicate `\end{document}` (structural — dead zone)
+First `\end{document}` is at line 473. Lines 474–885 contain duplicate slide content and a second `\end{document}` at line 885. LaTeX stops at line 473; everything after is silently ignored. This dead zone appears to be the remnant of a previous editing session where content was duplicated rather than moved.
+
+## Fixes Applied
+
+### Fix 1 — Line 104: `\quote{byte}` → `''byte''` and `/footnote` → `\footnote` — DONE
+`\quote{byte} as 6-bits/footnote{...}` replaced with `''byte'' as 6-bits\footnote{...}`.
+
+### Fix 2 — Line 139: `\quote{The Preliminaries}` → `\emph{The Preliminaries}` — DONE
+
+### Fix 3 — Line 182: `\ital{00}` → `\textit{00}` — DONE
+
+### Fix 4 — Line 186: `\ital{50}` → `\textit{50}` — DONE
+
+### Fix 5 — Dead zone removed — DONE
+Deleted lines 474–885 (everything after the first `\end{document}`). File is now 473 lines.
+
+### Fix 6 — `\verb` inside frame without `[fragile]` at line 186 — DONE (unmasked by Fix 1)
+`\verb|NNIX|` and `\verb|MMIX|` were hidden behind the `\quote` cascade. In Beamer, `\verb` is illegal in frame arguments without `[fragile]`. Replaced both with `\texttt{NNIX}` and `\texttt{MMIX}`.
+
+### Compile — DONE
+Clean compile, 41 pages, zero errors. Status: COMPLETE.
