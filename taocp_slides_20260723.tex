@@ -89,10 +89,6 @@
 \begin{frame}{Scope of This Talk}
 	\begin{itemize}
 		\item Vol 1 of TAOCP and relevant Supplements
-		\item Donald Knuth
-			\begin{itemize}
-				\item Discussing this book requires discussing the author
-			\end{itemize}
 		\item Pros and cons
 	\end{itemize}
 \end{frame}
@@ -115,10 +111,10 @@
 		\begin{column}{.66\textwidth}
 			\begin{itemize}
 				\item 
-					``...[A]fter decades of observation I've come to believe that one particular talent stands out among the world-class programmers I've known --- namely, an ability to move effortlessly between different levels of abstraction''
+					\begin{quotation}...[A]fter decades of observation I've come to believe that one particular talent stands out among the world-class programmers I've known --- namely, an ability to move effortlessly between different levels of abstraction''\end{quotation}
 \cite[p.~iii]{ruckert2015}
 				\item 
-					``The process of preparing programs for a digital computer is especially attractive, not only because it can be economically and scientifically rewarding but also because it can be an aesthetic experience much like composing poetry or music.'' 
+					\begin{quotation}The process of preparing programs for a digital computer is especially attractive, not only because it can be economically and scientifically rewarding but also because it can be an aesthetic experience much like composing poetry or music.\end{quotation}
 				\cite[p.~v]{knuth1997taocp1}
   			\end{itemize}
 		\end{column}
@@ -350,79 +346,23 @@ Also offered a version of the reward for errors found in \TeX{} source code, dou
 \end{columns}
 \end{frame}
 
-\begin{frame}{Memory Management}{Savoring Every Byte}
-	\begin{columns}
-	\begin{column}{.66\textwidth}
-	Presented Optimizations Include
-	\begin{itemize}
-		\item two stacks, one block
-		\item assembly-level garbage collection
-		\item algorithms for dynamic memory allocation
-		\item reusing node fields (see excerpt)
-	\end{itemize}
-	\end{column}
-	\begin{column}{.37\textwidth}
-	\includegraphics[width=\textwidth]{list-heads.pdf}
-		In Chapter 2.3.5, Knuth suggests finding uses for the shaded out cells in the header nodes including `a reference count, or to a pointer to the right end of the List, or an alphabetic name, or a ``scratch'' field that aids traversal algorithms, etc.'
-	\end{column}
-	\end{columns}
-\end{frame}
-
-%=====================================================================
-% Antithesis (~8 min)
-%=====================================================================
-\section{Antithesis}
-\begin{frame}
-  Some Counterarguments..
-\end{frame}
-\begin{frame}{TAOCP is Famous for Celebrity Over Content}{The Bill Gates Endorsement}
-\begin{columns}
-	\begin{column}{.66\textwidth}
-	``If you think you're a really good programmer...read [Knuth's] Art of Computer Programming... You should definitely send me a r\'esum\'e if you can read the whole thing''
-- Bill Gates
-	\end{column}
-	\begin{column}{.37\textwidth}
-		\includegraphics[width=\textwidth]{bill-gates.jpg}
-	\end{column}
-\end{columns}
-\end{frame}
-
-\begin{frame}{Knuth as Celebrity}{"Curious Character" Has Already Been Taken}
-"Oh did you know Donald Knuth..."
-	\begin{itemize}
-		\item Wrote an article for MAD Magazine when he was 19?
-		\item Has a pipe organ in his house?
-		\item Doesn't use email?		
-		\item Was referred to as ``The Yoda of Silicon Valley'' by the New York Times? 
-	\end{itemize}
-\end{frame}
-
-\begin{frame}{The Problem With Celebrity}{Back to Bill Gates}
-	Fame is Fragile
-	\begin{columns}
-		\begin{column}{.5\textwidth}
-			Bill Gates' Association With Jeffry Epstein
-			\begin{itemize}
-				\item In June 2026, Gates testified before the US House Oversight Committee about how he knew the convicted sex trafficker
-				\item Gates denied wrongdoing or knowledge of Epstein's crimes
-			\end{itemize}
-		\end{column}
-		\begin{column}{.5\textwidth}
-		\includegraphics[width=\textwidth,height=0.35\textheight,keepaspectratio]{bill-gates.jpg}\\
-		\includegraphics[width=\textwidth,height=0.35\textheight,keepaspectratio]{epstein.jpg}
-		\end{column}
-	\end{columns}
-\end{frame}
-
-\begin{frame}{The Problem With Celebrity}{Fame is Irrelevant}
-"Oh did you know Donald Knuth..."
-	\begin{itemize}
-		\item Is a devout Lutheran?
-		\item Wrote ``3:16 Bible Texts Illuminated''?
-		\item Discusses his religious beliefs in the book ``Things a Computer Scientist Rarely Talks About''?
-	\end{itemize}
-If this aspect of his public persona has nothing to do with the work in TAOCP, then neither do the 'funny little man' quirks. 
-\end{frame}
+%\begin{frame}{Memory Management}{Savoring Every Byte}
+%	\begin{columns}
+%	\begin{column}{.66\textwidth}
+%	Presented Optimizations Include
+%	\begin{itemize}
+%		\item two stacks, one block
+%		\item assembly-level garbage collection
+%		\item algorithms for dynamic memory allocation
+%		\item reusing node fields (see excerpt)
+%	\end{itemize}
+%	\end{column}
+%	\begin{column}{.37\textwidth}
+%	\includegraphics[width=\textwidth]{list-heads.pdf}
+%		In Chapter 2.3.5, Knuth suggests finding uses for the shaded out cells in the header nodes including `a reference count, or to a pointer to the right end of the List, or an alphabetic name, or a ``scratch'' field that aids traversal algorithms, etc.'
+%	\end{column}
+%	\end{columns}
+%\end{frame}
 
 \begin{frame}{TAOCP is Darn Hard to Read}
   \begin{itemize}
@@ -436,18 +376,6 @@ If this aspect of his public persona has nothing to do with the work in TAOCP, t
           is its own learning curve
   \end{itemize}
 It's a math textbook wearing a computer suit.
-\end{frame}
-
-\begin{frame}{Knuth Works Slow}
-  \begin{itemize}
-    \item Volume 1: 1968
-    \item Volume 2: 1969
-    \item Volume 3: 1974
-    \item interrupted work on TAOCP to write \TeX{}
-\item Volume 4A: 2011
-\item Volume 4B: 2022
-    \item A ``notorious perfectionist'' \cite{roberts2018yoda}\cite{acmturingknuth}
-  \end{itemize}
 \end{frame}
 
 \begin{frame}{TAOCP Is Incomplete}
@@ -479,7 +407,7 @@ It's a math textbook wearing a computer suit.
 Some Rejoinders...
 \end{frame}
 
-\begin{frame}{Hard To Read -> Written With Rigor}
+\begin{frame}{Written With Rigor}
   \begin{itemize}
     \item Proofs of algorithms by induction
     \item History and lineage fully cited
@@ -487,7 +415,7 @@ Some Rejoinders...
   \end{itemize}
 \end{frame}
 
-\begin{frame}{Knuth Works Slow -> Designed to Endure}
+\begin{frame}{Designed to Endure}
 From the introduction:``...my new goal has been to concentrate on ``classic'' techniques that are likely to remain important for many more decades\ldots, '' \cite{knuth1997taocp1}
 
 Some others agree
@@ -501,7 +429,7 @@ course on data structures...'' - Frank Ruskey on teaching TAOCP in 2011 \cite{ru
 \end{itemize}
 \end{frame}
 
-\begin{frame}{Outdated -> Historical Appreciation}
+\begin{frame}{Historical Context}
   \begin{columns}
     \begin{column}{0.55\textwidth}
       \begin{itemize}
@@ -541,7 +469,7 @@ Hamiltonian Cycles Are:
       \begin{itemize}
         \item Defined as A round trip that visits every vertex on a graph exactly once and returns to the origin\footnote{Not to be confused with an Eulerian Path, which is a cycle that visits each \textit{edge} exactly once}
         \item Named after Sir William Rowan Hamilton, who sold it as a puzzle game in 1857
-        \item The topic of an upcoming section of TAOCP ``Section 7.2.4: Hamiltonian Paths and Cycles''\cite{knuthfasc8a}
+        \item The topic of an upcoming section of TAOCP ``Section 7.2.2.4: Hamiltonian Paths and Cycles''\cite{knuthfasc8a}
       \end{itemize}
     \end{column}
     \begin{column}{0.42\textwidth}
@@ -563,8 +491,8 @@ It was solved for \(m=3\). The ``open problem'' part was to generalize ``for all
 
 \end{frame}
 
-\begin{frame}{Knuth, AI and ``Hats Off To Claude''}{Enter Fillip Stappers}
-	His associate, Fillip Stappers ran the question through Claude Opus 4.6 with the following guideline:\footnote{It's unknown whether this was a system prompt or manual boilerplate, the syntax strongly suggests a markdown file}
+\begin{frame}{Knuth, AI and ``Hats Off To Claude''}{Enter Filip Stappers}
+	His friend, Filip Stappers ran the question through Claude Opus 4.6 with the following guideline:\footnote{It's unknown whether this was a system prompt or manual boilerplate, the syntax strongly suggests a markdown file}
 	\begin{quotation}
 	** After EVERY exploreXX.py run, IMMEDIATELY update this file [plan.md] before doing anything else. ** No exceptions. Do not start the next exploration until the previous one is documented here.
 	\end{quotation}
