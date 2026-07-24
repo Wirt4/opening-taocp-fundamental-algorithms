@@ -4,10 +4,14 @@
 \usepackage{mflogo}
 \usepackage{tikz}
 \usepackage{xcolor}
-\usetikzlibrary{arrows.meta}
+\usepackage{biblatex}
+\addbibresource{taocp_slides_20260723.bib}
+\let\oldcite\cite
+\renewcommand{\cite}[2][]{\textsubscript{\oldcite[#1]{#2}}}
+\usetikzlibrary{arrows.meta, positioning}
 
 \title{Opening \emph{The Art of Computer Programming}}
-\author{Wirt ``Erik'' Salthouse}
+\author{Wirt ``Erik'' Salthouse \\ \href{mailto:wirt.salthouse@gmail.com}{wirt.salthouse@gmail.com}}
 \date{2026 July 23}
 
 \begin{document}
@@ -56,7 +60,7 @@
         \item Professor Emeritus, Stanford University
 	\item PhD. in Mathematics
         \item Began writing TAOCP in 1962
-	\item Won the 1974 Turing Award \indent The award's citation specifically mentioned TAOCP
+	\item Won the 1974 Turing Award for TAOCP\cite{acm1974Knuth}
       \end{itemize}
     \end{column}
   \end{columns}
@@ -68,7 +72,7 @@
       \begin{itemize}
 	\item An introduction to coding
 	\item A manual for a high-level language
-	\item A silver bullet %add citation to the no silver bullets essay in mythical man month
+	\item A silver bullet \cite{brooks1995manmonth} %add citation to the no silver bullets essay in mythical man month
         \item Short
       \end{itemize}
     \end{column}
@@ -105,7 +109,7 @@
       \end{itemize}
     \end{column}
   \end{columns}
-\cite{3}\cite{4}
+\cite{britannica}\cite{eisenson1967film}
 
 {\large What do you do with a large system? Simulate it!}
 \end{frame}
@@ -123,9 +127,9 @@
       \end{itemize}
     \end{column}
   \end{columns}
-\cite[pp.~144--185]{5}
+\cite[pp.~144--185]{knuth1997taocp}
 \end{frame}
-%TODO - add a photo of the suppliments and a definition of "Fascicle"
+
 \begin{frame}{MMIX: The Replacement}
   \begin{center}
     \includegraphics[width=\textwidth,height=0.6\textheight,keepaspectratio]{MMIX.jpg}
@@ -133,18 +137,17 @@
   \begin{itemize}
     \item Abstraction of RISC architecture
     \item Word size of 64 bits
-    \item Consistent Base 2 numbering
+    \item Consistent base 2 numbering
   \end{itemize}
-  \cite[pp.~2--50]{6}
+  \cite[pp.~2--50]{knuth2005mmix}
 \end{frame}
 
-\begin{frame}{MIX and Mixed Reactions}
-	\verb|MIXAL| and \verb|MMIXAL| Languages
+\begin{frame}[fragile]{MIX and Mixed Reactions}
+	\verb|MIXAL| and \verb|MMIXAL|
 	\begin{itemize}
 		\item Only reason to study them is to study TAOCP
-		%todo- add citations for a couple of established MIX emulators
 		\item syntactically consistent, but still hypothetical
-		\item you can find \verb|MIX| and \verb|MMIX| simulators on line\nocite{*}\footnote{like mine at \url{https://github.com/Wirt4/mmix-simulator}, end of plug}
+		\item you can find \verb|MIX| and \verb|MMIX| simulators online\cite{tryfonas2018MIXWare}\cite{batdalov2017MIXEmulator}\footnote{like mine at \color{blue}{\url{https://github.com/Wirt4/mmix-simulator}}}
 	       \item They're more a form of \emph{notation}
 	\end{itemize}
 \end{frame}
@@ -167,7 +170,7 @@
 
   \begin{flushright}
 	With textbook exercises for each
-      \cite[pp.10~123]{5}
+      \cite[pp.10~123]{knuth1997taocp}
     \end{flushright}
 \end{frame}
 
@@ -179,20 +182,23 @@
 		\item 20: Medium
 		\item 30: Moderate (\(\ge\) 2 hours' work)
 		\item 40: Term project
-		\item 50: Research Problem
-	\end{itemize}\cite[p.~xvii]{5}
+		\item 50: Research Problem (not yet solved)
+	\end{itemize}\cite[p.~xvii]{knuth1997taocp}
 \end{frame}
 
 \begin{frame}
-  [\textit{00}] Problem:
+{\large Level 0 Problem:}
 	\begin{quotation}
 	What are $\lfloor 1.1 \rfloor$, $\lfloor -1.1 \rfloor$, \(\lfloor 0.99999 \rfloor\), and \(\lfloor lg 35 \rfloor\) ?
-	\end{quotation}\cite[p.~41]{5}
+	\end{quotation}
+	\cite[p.~41]{knuth1997taocp}
 
-  [\textit{50}] Problem:
+
+      {\large Level 50 Problem:}
 	\begin{quotation}
         Write a book about operating systems, which includes the complete design of an \texttt{NNIX} kernel for the \texttt{MMIX} architecture.
-	\end{quotation}\cite[p.~28]{6}
+	\end{quotation}
+	\cite[p.~28]{knuth2005mmix}
 \end{frame}
 
 \begin{frame}{Big O Notation}
@@ -202,9 +208,10 @@
     \item \(O\) for upper bound
     \item \(\Omega\) for lower bound
     \item \(\Theta\) for when \(O\) and \(\Omega\) are essentially the same
-  \end{itemize}\cite[pp.~107--111]{5}
+  \end{itemize}\cite[pp.~107--111]{knuth1997taocp}
 
-  In other words, estimates can be \textbd{``sloppy --- but in a satisfactorily controlled way''}\cite{8}
+
+Estimates can be \textit{}\textbf{``sloppy --- but in a satisfactorily controlled way''}\cite{borovik2008calculus}
 \end{frame}
 
 \begin{frame}
@@ -212,41 +219,53 @@
   \includegraphics[width=\textwidth]{runtime-complexity.png}
 \end{frame}
 
-\begin{frame}{Knuth on Big \(O\)}
-  \includegraphics{donald-knuth.jpg}
-  ``Indeed, I have not needed to use “o” in 2200 pages of The Art of Computer Programming, although many techniques of advanced calculus are applied throughout those books to a great variety of problems.''\cite{8}
+\begin{frame}{Knuth on Big \(O\)}{Everyone uses it except the guy who made it popular}
+  \begin{columns}
+    \begin{column}{.25\textwidth}
+  \includegraphics[width =\textwidth,keepaspectratio]{donald-knuth.jpg}
+\end{column}
+\begin{column}{.75\textwidth}
+  ``Indeed, I have not needed to use “o” in 2200 pages of The Art of Computer Programming, although many techniques of advanced calculus are applied throughout those books to a great variety of problems.''\cite{borovik2008calculus}
+\end{column}
+\end{columns}
 \end{frame}
 
 \begin{frame}{Data Structures}{Inch Wide, Mile Deep}
 	\begin{itemize}
-		\item Lists (both arrays and linked-lists)\cite[pp.~22--268]{5}
+		\item Lists (both arrays and linked-lists)\cite[pp.~22--268]{knuth1997taocp}
 		\begin{itemize}
 			\item stacks
 			\item queues
 			\item double-ended queues/deques
-		\end{itemize} \cite[pp.~238--244]{5}
-		\item 2D Arrays \cite[pp.~298--301]{5}
+		\end{itemize} \cite[pp.~238--244]{knuth1997taocp}
+		\item 2D Arrays \cite[pp.~298--301]{knuth1997taocp}
 		\item Graphs
 		\begin{itemize}
-			\item Free trees (acyclic connected)\cite[pp.~363--369]{5}
-			\item Oriented trees (acyclic, connected directed)\cite[pp.~372--376]{5} 
-			\item Multilinked Structures\cite[pp.~424--433]{5}
-			\item Binary trees\cite[pp.~312--347]{5}
+			\item Free trees (acyclic connected)\cite[pp.~363--369]{knuth1997taocp}
+			\item Oriented trees (acyclic, connected directed)\cite[pp.~372--376]{knuth1997taocp} 
+			\item Multilinked Structures\cite[pp.~424--433]{knuth1997taocp}
+			\item Binary trees\cite[pp.~312--347]{knuth1997taocp}
 		\end{itemize}
 	\end{itemize}
 \end{frame}
 
+\begin{frame}
+  \large Memory Optimization Example
+  \end{frame}
+
 \begin{frame}{What I Told You About This Matrix?}
-\[\begin{pmatrix}
+
+
+  {\large\[\begin{pmatrix}
 50 & 0 & 0 & 0\\
 10 & 0 & 20 & 0\\
 0 & 0 & 0 & 0\\
 -30 & 0 & -60 & 5
-\end{pmatrix}\]
+\end{pmatrix}\]}
 \end{frame}
 
 \begin{frame}{Sequential Allocation}
-			\[\operatorname{LOC}(A[J, K]) = a_0 + a_1J + a_2K\]\cite[p. 229]{5}
+			\[\operatorname{LOC}(A[J, K]) = a_0 + a_1J + a_2K\]\cite[p. 229]{knuth1997taocp}
 				or as we'd know it
 			\begin{align*}
 				&\text{address of } \texttt{arr[i][j]} \\
@@ -258,65 +277,47 @@
 
 
 \begin{frame}{Dead Space}
-\[\begin{pmatrix}
+
+
+  {\large\[\begin{pmatrix}
   50 & \redzero & \redzero & \redzero\\
 10 & \redzero & 20 & \redzero\\
 \redzero & \redzero & \redzero & \redzero\\
 -30 & \redzero & -60 & 5
-\end{pmatrix}\]
+\end{pmatrix}\]}
 \end{frame}
 
 \begin{frame}{Orthogonal Array}{A 2D Linked List}
 	\includegraphics[width=\textwidth]{linked-list-matrix.pdf}
 \end{frame}
 
+\begin{frame}
+
+  {\large But \ldots}
+  {\large TAOCP is a ``classic'' text}
+  \begin{itemize}
+    \item Some techniques hold up
+    \item Some don\'t
+    \item changes in hardware behavior can affect the abstraction
+  \end{itemize}
+  \end{frame}
+
 \begin{frame}{Caveat}
-  \includegraphics{donald-knuth.jpg}
+  \begin{columns}
+    \begin{column}{.25\textwidth}
+  \includegraphics[width=\textwidth, keepaspectratio]{donald-knuth.jpg}
+\end{column}
+\begin{column}{.75\textwidth}
 	\begin{quotation}
 \ldots premature optimization is the root of all evil \ldots
-	\end{quotation}\cite{9}
-\end{frame}
-
-\begin{frame}
-  \begin{tikzpicture}
-  \includegraphics{tired-kitten.jpg}
-  \node{Phew!}
-\end{tikzpicture}
-\end{frame}
-
-
-\begin{frame}
-  \begin{tikzpicture}
-  \includegraphics{meme.png}
-  \node{Boundary Tags make for great memory optimization}
-\end{tikzpicture}
-\end{frame}
-
-\begin{frame}{TAOCP's History and Bibliography Sections}
-    TAOCP cites many sources, ranging from \ldots...
-    \begin{columns}
-      \begin{column}{0.33\textwidth}
-	What You'd Expect
-	\begin{itemize}
-	  \item Grace Hopper and the Harvard Mark I ~ 1959
-	  \item Alan Turing ~ 1946
-	  \item Edsger Dijkstra ~ 1959
-	\end{itemize}\cite[pp.~229--231]{5}
+	\end{quotation}\cite{acm2007programmingAsAnArt}
       \end{column}
-      \begin{column}{0.33}{\textwidth}
-	To Really Deep Cuts
-	\begin{itemize}
-	  \item Pierre Laplace ~ 1812\cite[p.~87]{5}
-	  \item Paul Bachmann ~ 1894\cite[p.~107]{5}
-	  \item Leonhard Euler ~ 1732\cite[p.111]{5}
-	\end{itemize}
-      \end{column}
-    \end{columns}
+      \end{columns}
 \end{frame}
 
 \begin{frame}{The \$2.56 Bug Bounty}
         \begin{quotation}
-	  ``\ldots I will cheerfully award \$2.56 to the first finder of each technical, typographical, or historical error''\cite[p.~xi]{5}
+	  ``\ldots I will cheerfully award \$2.56 to the first finder of each technical, typographical, or historical error''\cite[p.~xi]{knuth1997taocp}
       \end{quotation}
   \begin{columns}
     \begin{column}{0.45\textwidth}
@@ -325,8 +326,8 @@
     \begin{column}{0.55\textwidth}
       \begin{itemize}
         \item \$2.56 = 256 cents = one ``hexadecimal dollar''
-	\item Knuth personally signed and mailed real checks until 2008\cite{10}
-	\item Replaced with the ``Bank of San Serriffe'' \url{https://www-cs-faculty.stanford.edu/~knuth/boss.html}
+	\item Knuth personally signed and mailed real checks until 2008\cite{ruskey2011teaching}
+	\item Replaced with the ``Bank of San Serriffe'' \cite{knuth2008sanSeriffe}
       \end{itemize}
     \end{column}
   \end{columns}
@@ -350,18 +351,19 @@
 
 \begin{frame}
   \begin{center}
-    {\Huge \ldots but what about AI?}
+    {\Huge \ldots But what about AI?}
   \end{center}
 \end{frame}
 
 \begin{frame}{Knuth and AI}{Hamiltonian Cycles}
-Hamiltonian Cycles Are:
+{\large Hamiltonian Cycles Are:}
   \begin{columns}
     \begin{column}{0.58\textwidth}
       \begin{itemize}
-        \item Defined as A round trip that visits every vertex on a graph exactly once and returns to the origin\footnote{Not to be confused with an Eulerian Path, which is a cycle that visits each \textit{edge} exactly once}
+        \item Defined as A round trip that visits every vertex on a graph exactly once and returns to the origin
         \item Named after Sir William Rowan Hamilton, who sold it as a puzzle game in 1857
-        \item The topic of a draft of TAOCP ``Section 7.2.2.4: Hamiltonian Paths and Cycles'' currently under peer review
+	\item The topic of a draft of TAOCP ``Section 7.2.2.4: Hamiltonian Paths and Cycles''
+	\item The draft is currently under peer review\cite{knuthfasc8a}
       \end{itemize}
     \end{column}
     \begin{column}{0.42\textwidth}
@@ -372,42 +374,41 @@ Hamiltonian Cycles Are:
   \end{columns}
 \end{frame}
 
-\begin{frame}{Knuth and AI}{The Story}
-
-Knuth was working with a problem with Hamiltonian cycles:
+\begin{frame}{Knuth and AI}{The Problem}
 
 \begin{quotation}Consider the digraph with \(m^3\) vertices \(ijk\) for \(0 \le i,j,k < m\), and three arcs from each vertex, namely to \(i^+jk\), \(ij^+k\) and \(ijk^+\), where \(i^+ = (i+1)\bmod m\). Try to find a general decomposition of the arcs into three directed \(m^3\)-cycles, for all \(m > 2\).
-\end{quotation}
+\end{quotation}\cite{knuth2026claude}
 
 It was solved for \(m=3\). The ``open problem'' part was to generalize ``for all \(m > 2\)''.
 
 \end{frame}
 
-\begin{frame}{Knuth, AI and ``Hats Off To Claude''}{Enter Filip Stappers}
-	His friend, Filip Stappers ran the question through Claude Opus 4.6 with the following guideline:\footnote{It's unknown whether this was a system prompt or manual boilerplate, the syntax strongly suggests a markdown file}
+\begin{frame}{Knuth, AI and ``Hats Off To Claude''}
+  Filip Stappers ran the question through Claude Opus 4.6 with the following coaching:
+
+
 	\begin{quotation}
 	** After EVERY exploreXX.py run, IMMEDIATELY update this file [plan.md] before doing anything else. ** No exceptions. Do not start the next exploration until the previous one is documented here.
-	\end{quotation}
+      \end{quotation}\cite{knuth2026claude}
+      
 
-	After ~1 hour of multiple explorations, Stappers found a generalization for odd values of \(m\).
-
-	Knuth formally proved it by hand and posted a paper titled ``Claude's Cycles'' praising the innovative use of the model and its capabilities.
-\end{frame}
-
-\begin{frame}{Knuth and AI}{A Dramatization}
-	\begin{center}
-		\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{comic/hats_off_to_claude.pdf}
-	\end{center}
+      \begin{itemize}
+	\item Stappers found a generalization for odd values of \(m\).
+	\item Knuth wrote the proof
+	\item Kim Morrison formalized the proof\cite{morrison2026Lean}
+	\item Knuth praised the innovative use of the model and its capabilities in a paper termed``Claude's Cycles''\cite{knuth2026claude}
+      \end{itemize}
 \end{frame}
 
 \begin{frame}
-  Thank You
+
+  {\large Thank You}
+  { \centering \includegraphics[width=.75\textwidth, keepaspectratio]{assets/comic/panel_one.pdf}}
+  
 \end{frame}
 
 \begin{frame}[allowframebreaks]{References}
-  \nocite{*}
-  \bibliographystyle{apalike}
-  \bibliography{taocp_slides_20260723}
+  \printbibliography
 \end{frame}
 
 \end{document}
